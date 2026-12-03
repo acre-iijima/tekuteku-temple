@@ -324,3 +324,7 @@ body.no-market #marketCard { display: none !important; }
   .kk-seg button { font-size: 15px; }
   .kk-dval { font-size: 12px; }
 }
+
+/* レシートを撮るボタン（ショートカット「レシート」を起動） */
+.kk-receipt { display: block; margin: 0 0 8px; padding: 6px 10px; text-align: center; font-weight: 800; font-size: 16px; color: var(--ink, #2b2b2b); text-decoration: none; background: #fff; border: 2.5px solid #2b2b2b; border-radius: 999px; box-shadow: 2px 2px 0 #2b2b2b; }
+.kk-receipt:active { transform: translate(2px, 2px); box-shadow: none; }
