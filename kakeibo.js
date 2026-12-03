@@ -841,6 +841,15 @@
   let receiptText = null;
   function takeReceiptParam() {
     try {
+      // #receipt=…（おすすめ。長いレシートでもサーバーに送られないので、404 にならない）
+      const h = location.hash || '';
+      if (/^#receipt=/.test(h)) {
+        let t = h.slice(9);
+        try { t = decodeURIComponent(t.replace(/\+/g, '%20')); } catch (e) { /* そのまま */ }
+        receiptText = t;
+        history.replaceState(null, '', location.pathname + location.search);
+        return;
+      }
       const params = new URLSearchParams(location.search);
       if (!params.has('receipt')) return;
       receiptText = String(params.get('receipt') || '');
@@ -1036,6 +1045,14 @@
   }
 
   takeReceiptParam();
+  // アプリを開いたままショートカットから戻ってきたとき（#receipt= だけ変わる）
+  window.addEventListener('hashchange', () => {
+    takeReceiptParam();
+    if (receiptText != null && window.Kakeibo && window.Kakeibo.ready) {
+      const text = receiptText; receiptText = null;
+      setTimeout(() => openFromReceipt(text), 200);
+    }
+  });
   window.Kakeibo = {
     ready: false,
     init(app) {
