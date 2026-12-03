@@ -14,6 +14,8 @@
   }
   function save() {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { /* 保存できなくても動く */ }
+    // サーバーへの自動バックアップ（sync.js。設定があるときだけ）
+    if (window.TekuSync) window.TekuSync.changed();
   }
   const state = load();
 
@@ -558,8 +560,11 @@
     renderReview(now);
     drawCat(poseFor(info, steps, now), propsFor(now));
     // 1日1回だけ、控えのおすすめに入れかわることがある（歩数が届いたときは出さない）
-    const nudge = !nudgeQuiet && hourOverride == null ? backupNudge(ymd(now)) : null;
-    showBubble(nudge || buildMessage(now, info, steps));
+    // 家計簿をつけたあとは、そのひとこと（window.Kakeibo は kakeibo.js）
+    const kkLine = window.Kakeibo && Kakeibo.takeLine();
+    const nudge = !kkLine && !nudgeQuiet && hourOverride == null ? backupNudge(ymd(now)) : null;
+    showBubble(kkLine || nudge || buildMessage(now, info, steps));
+    if (window.Kakeibo) Kakeibo.renderCard();
   }
   let nudgeQuiet = false;
 
@@ -2036,9 +2041,11 @@
     $('manualDate').value = ymd(new Date());
     $('manualSteps').value = '';
     $('baseUrl').textContent = location.origin + location.pathname + '?steps=';
+    $('showMarket').checked = !!state.settings.showMarket;
     renderBackupInfo();
     openSheet('settingsSheet');
   });
+  $('showMarket').addEventListener('change', (e) => { state.settings.showMarket = e.target.checked; save(); applyMarketSetting(); });
   $('catName').addEventListener('change', (e) => { state.settings.catName = e.target.value.trim(); save(); });
   $('catBirthday').addEventListener('change', (e) => { state.settings.catBirthday = e.target.value; save(); });
   $('manualSave').addEventListener('click', () => {
@@ -2052,10 +2059,13 @@
 
   // ---------- バックアップ ----------
   const BACKUP_PREFIX = 'TEKUTEKU1:';
-  function makeBackup() {
+  // 控えの中身（ファイル・コピー・サーバーの自動バックアップで共通）
+  function backupJson() {
     memoData();
-    const json = JSON.stringify({ days: state.days, settings: state.settings, memoGenres: state.memoGenres, memoList: state.memoList, todo: state.todo || null });
-    return BACKUP_PREFIX + btoa(unescape(encodeURIComponent(json)));
+    return JSON.stringify({ days: state.days, settings: state.settings, memoGenres: state.memoGenres, memoList: state.memoList, todo: state.todo || null, kakeibo: state.kakeibo || null });
+  }
+  function makeBackup() {
+    return BACKUP_PREFIX + btoa(unescape(encodeURIComponent(backupJson())));
   }
   $('backupCopy').addEventListener('click', () => {
     const code = makeBackup();
@@ -2109,9 +2119,11 @@
         list.forEach((p) => { if (typeof p === 'string' && !mine.includes(p)) mine.push(p); });
       });
     }
+    // 家計簿は、まだ無い記録だけ足す（古い控えには入っていない）
+    const kkN = data.kakeibo && window.Kakeibo ? Kakeibo.merge(data.kakeibo) : 0;
     save();
     renderBackupInfo();
-    toast(n || !memoN ? `${n}日ぶんの記録を、もどしました` : `メモを ${memoN}こ もどしました`);
+    toast(n || (!memoN && !kkN) ? `${n}日ぶんの記録を、もどしました` : memoN ? `メモを ${memoN}こ もどしました` : `家計簿を ${kkN}件 もどしました`);
   }
   $('backupRestore').addEventListener('click', () => {
     const data = parseBackup($('backupText').value);
@@ -2208,6 +2220,9 @@
     if (!has) return null;
     const last = state.settings.lastFileBackup;
     if (parseYmd(last) && daysBetween(last, today) < 5) return null;
+    // サーバーへの自動バックアップが3日以内にうまくいっていれば、すすめない
+    const sy = state.sync;
+    if (window.FIREBASE_CONFIG && sy && sy.uid && sy.lastOk && Date.now() - sy.lastOk < 3 * 864e5) return null;
     state.backupNudge = today;
     save();
     return BACKUP_NUDGE[hash(today + 'nudge') % BACKUP_NUDGE.length];
@@ -2684,6 +2699,16 @@
   });
   memoData();
 
+  // ---------- 家計簿（kakeibo.js）へ渡すもの ----------
+  window.TekuApp = { state, save, toast, openSheet, closeSheet, showBubble, cheer: () => cheer(), render: () => render(), backupJson, applyBackup };
+  if (window.Kakeibo) Kakeibo.init(window.TekuApp);
+  // マーケットは、せっていで「表示」にしたときだけ（ふだんは出さず、取りにもいかない）
+  function applyMarketSetting() {
+    const on = !!state.settings.showMarket;
+    document.body.classList.toggle('no-market', !on);
+    if (on && !applyMarketSetting.started) { applyMarketSetting.started = true; Market.init(); }
+  }
+
   // ---------- 起動 ----------
   const received = receiveFromUrl();
   if (received != null) {
@@ -2701,8 +2726,8 @@
   Weather.refresh(render);
   // ニュースの帯
   News.init();
-  // マーケットのウィジェット
-  Market.init();
+  // マーケットのウィジェット（せっていで表示にしたときだけ）
+  applyMarketSetting();
 
   // 開きっぱなしで日付や時間帯が変わっても追いつく
   let lastKey = ymd(new Date()) + timeOfDay(new Date().getHours());

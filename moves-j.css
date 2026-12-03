@@ -1,0 +1,226 @@
+/* 派手な動き 第6弾（moves-j）：小さいしぐさ 40種（あそび・はんのう・ねむり）
+   ねこ：.cat-btn.mv.mv-j-〇〇 ／ おまけ：.mv-extra.mvx-j.mvx-j-〇〇 ／ keyframes は kfj- ではじめる */
+.mvx-j-ov { left: 0; top: 0; width: 100%; animation: kfj-in var(--mvd) both; }
+.mvx-j-ov * { transform-box: fill-box; transform-origin: 50% 50%; }
+@keyframes kfj-in { 0% { opacity: 0; } 8%, 88% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes kfj-spin { to { transform: rotate(360deg); } }
+@keyframes kfj-flk { 50% { opacity: 0; } }
+@keyframes kfj-rise { 0% { opacity: 0; transform: translate(0, 10px); } 25% { opacity: 1; } 100% { opacity: 0; transform: translate(14px, -30px); } }
+@keyframes kfj-pop { 0%, 8% { opacity: 0; transform: scale(.3); } 14%, 30% { opacity: 1; transform: none; } 36%, 100% { opacity: 0; } }
+@keyframes kfj-br { 0%, 50%, 100% { transform: none; } 25%, 75% { transform: scale(1.02, .97); } }
+
+/* ---------- あそび ---------- */
+.cat-btn.mv.mv-j-buttwiggle { animation-name: kfj-bw; transform-origin: 25% 100%; }
+@keyframes kfj-bw { 0%, 100% { transform: none; } 6%, 14%, 22%, 30%, 38% { transform: rotate(-2.5deg) scaleY(.96); } 10%, 18%, 26%, 34%, 42% { transform: rotate(2.5deg) scaleY(.96); } 50% { transform: scale(1.04, .9); } 62% { transform: translate(-22%, -22%) rotate(-8deg); } 72%, 88% { transform: translate(-30%, 0) scale(1.06, .94); } }
+.mvx-j-mouse .m { transform-origin: 50% 100%; animation: kfj-bwm var(--mvd) both; }
+@keyframes kfj-bwm { 0%, 69% { transform: none; } 73%, 100% { transform: scale(1.3, .4); } }
+
+.cat-btn.mv.mv-j-tailchase { animation-name: kfj-tc; animation-timing-function: linear; transform-origin: 50% 90%; }
+@keyframes kfj-tc { 0%, 64% { transform: translate(0, 0) scaleX(1); } 8%, 24%, 40%, 56% { transform: translate(0, -6%) scaleX(-1); } 16% { transform: translate(4%, 0) scaleX(1); } 32% { transform: translate(-4%, 0) scaleX(1); } 48% { transform: translate(0, 0) scaleX(1); } 72% { transform: rotate(-6deg); } 80% { transform: rotate(5deg); } 88% { transform: rotate(-3deg); } 100% { transform: none; } }
+.mvx-j-swirl { animation-name: kfj-late; }
+.mvx-j-swirl path { animation: kfj-spin .5s linear infinite; }
+@keyframes kfj-late { 0%, 66% { opacity: 0; } 72%, 94% { opacity: 1; } 100% { opacity: 0; } }
+
+.cat-btn.mv.mv-j-feather { animation-name: kfj-fe; }
+@keyframes kfj-fe { 0%, 20%, 34%, 46%, 60%, 72%, 86%, 100% { transform: none; } 28%, 54%, 80% { transform: translate(3%, -5%) rotate(5deg); } }
+.mvx-j-wand .f { transform-origin: 100% 0; animation: kfj-fw .5s ease-in-out infinite alternate; }
+@keyframes kfj-fw { from { transform: rotate(-12deg); } to { transform: rotate(14deg); } }
+
+.cat-btn.mv.mv-j-ballaway { animation-name: kfj-ba; }
+@keyframes kfj-ba { 0%, 14%, 86%, 95%, 100% { transform: none; } 8% { transform: translateX(-4%); } 40%, 72% { transform: rotate(-2deg); } 90% { transform: translateY(-7%); } }
+.mvx-j-ball .b { animation: kfj-bab var(--mvd) both; }
+@keyframes kfj-bab { 0%, 9% { transform: none; } 40%, 62% { transform: translateX(-340px) rotate(-900deg); } 86%, 100% { transform: none; } }
+
+.cat-btn.mv.mv-j-leafcatch { animation-name: kfj-lc; }
+@keyframes kfj-lc { 0%, 56%, 64%, 82%, 92%, 100% { transform: none; } 20% { transform: rotate(-3deg); } 40% { transform: rotate(3deg); } 60% { transform: translateY(-4%) scale(1.04, .96); } 86% { transform: scaleY(.96); } }
+.mvx-j-leaf .l1 { animation: kfj-lc1 var(--mvd) ease-in-out both; }
+.mvx-j-leaf .l2 { animation: kfj-lc2 var(--mvd) ease-in both; }
+@keyframes kfj-lc1 { 0% { transform: none; } 20% { transform: translate(30px, 50px) rotate(30deg); } 40% { transform: translate(-20px, 110px) rotate(-20deg); } 58% { opacity: 1; transform: translate(6px, 200px) rotate(10deg); } 61%, 100% { opacity: 0; transform: translate(6px, 205px); } }
+@keyframes kfj-lc2 { 0%, 68% { opacity: 0; transform: none; } 72% { opacity: 1; } 86%, 100% { opacity: 1; transform: translateY(120px) rotate(-10deg); } }
+
+.cat-btn.mv.mv-j-bubbleswat { animation-name: kfj-bs; }
+@keyframes kfj-bs { 0%, 24%, 36%, 49%, 61%, 72%, 84%, 100% { transform: none; } 30%, 55%, 78% { transform: translateY(-3%) rotate(-6deg); } }
+.mvx-j-bubble .b { opacity: 0; animation: kfj-bub .9s ease-out calc(var(--mvd) * .04) both; }
+.mvx-j-bubble .b1 { animation-delay: calc(var(--mvd) * .29); }
+.mvx-j-bubble .b2 { animation-delay: calc(var(--mvd) * .52); }
+@keyframes kfj-bub { 0% { opacity: 0; transform: translateY(30px) scale(.5); } 20%, 80% { opacity: 1; } 80% { transform: translateY(-10px); } 100% { opacity: 0; transform: scale(1.9); } }
+
+.cat-btn.mv.mv-j-kicktoy { animation-name: kfj-br; }
+.cat-btn.mv.mv-j-kicktoy > .cat { animation: kfj-jit .09s linear calc(var(--mvd) * .15) 14 alternate; }
+@keyframes kfj-jit { from { transform: rotate(-3deg); } to { transform: rotate(3deg) translateX(2%); } }
+.mvx-j-kick svg { animation: kfj-flk .18s steps(1) infinite; }
+
+.cat-btn.mv.mv-j-tissue { animation-name: kfj-ti; }
+@keyframes kfj-ti { 0%, 10%, 23%, 36%, 49%, 62%, 100% { transform: none; } 15%, 28%, 41%, 54%, 67% { transform: translateY(-5%) scale(1.03, .97); } }
+.mvx-j-tis .t { opacity: 0; animation: kfj-tis .9s ease-out both; }
+@keyframes kfj-tis { 0% { opacity: 0; transform: none; } 15% { opacity: 1; } 45% { transform: translate(calc(var(--x) * .5), -70px) rotate(calc(var(--r) * .5)); } 100% { opacity: 1; transform: translate(var(--x), 60px) rotate(var(--r)); } }
+
+.cat-btn.mv.mv-j-sidehop { animation-name: kfj-sh; transform-origin: 50% 100%; }
+@keyframes kfj-sh { 0%, 100% { transform: none; } 6%, 86% { transform: scale(1.04, 1.08); } 14%, 30% { transform: translate(8%, -14%) scale(1.04, 1.08); } 22% { transform: translate(14%, 0) scale(1.06, 1); } 38%, 50% { transform: translate(22%, 0) scale(1.06, 1); } 58% { transform: translate(15%, -14%) scale(1.04, 1.08); } 66% { transform: translate(10%, 0) scale(1.06, 1); } 74% { transform: translate(5%, -14%) scale(1.04, 1.08); } 82% { transform: scale(1.06, 1); } }
+
+.cat-btn.mv.mv-j-zzzcatch { animation-name: kfj-zc; transform-origin: 50% 100%; }
+@keyframes kfj-zc { 0%, 40%, 58%, 100% { transform: none; } 48% { transform: translateY(-7%) rotate(-5deg) scale(1.03); } 52% { transform: translateY(-8%) rotate(-6deg); } 62%, 70% { transform: translateY(-1%); } 66%, 74% { transform: none; } }
+.mvx-j-zzz .z1, .mvx-j-zzz .z2, .mvx-j-zzz .z4 { opacity: 0; animation: kfj-rise 1.2s ease-out both; }
+.mvx-j-zzz .z2 { animation-delay: calc(var(--mvd) * .14); }
+.mvx-j-zzz .z4 { animation-delay: calc(var(--mvd) * .72); }
+.mvx-j-zzz .z3 { animation: kfj-zc3 var(--mvd) both; }
+@keyframes kfj-zc3 { 0%, 26% { opacity: 0; transform: translateY(10px); } 34% { opacity: 1; transform: none; } 50% { opacity: 1; transform: translate(-22px, 16px) scale(.8); } 52%, 100% { opacity: 0; transform: translate(-30px, 24px) scale(.3); } }
+
+.cat-btn.mv.mv-j-dandelion { animation-name: kfj-dl; transform-origin: 50% 100%; }
+@keyframes kfj-dl { 0%, 18%, 30%, 56%, 100% { transform: none; } 12%, 24% { transform: translateY(2%) scale(1.02); } 40% { transform: scale(1.06, .94); } 46% { transform: translateY(-2%) scale(.97, 1.03); } }
+.mvx-j-dande .h { animation: kfj-dh var(--mvd) both; }
+@keyframes kfj-dh { 0%, 42% { opacity: 1; transform: none; } 48%, 100% { opacity: 0; transform: scale(.4); } }
+.mvx-j-dande .s { animation: kfj-seed 1.3s ease-out both; }
+@keyframes kfj-seed { 0% { opacity: 0; transform: none; } 10% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--x), var(--y)) rotate(40deg); } }
+
+.cat-btn.mv.mv-j-missjump { animation-name: kfj-mj; transform-origin: 50% 100%; }
+@keyframes kfj-mj { 0%, 48%, 94%, 100% { transform: none; } 10% { transform: scale(1.06, .9); } 24% { transform: translate(14%, -30%) rotate(10deg) scale(.96, 1.06); } 30% { transform: translate(15%, -31%) rotate(8deg); } 38% { transform: translate(8%, -6%) rotate(2deg); } 42% { transform: translate(6%, 0) scale(1.08, .9); } 58%, 70%, 82% { transform: rotate(-2deg); } 64%, 76%, 88% { transform: rotate(1deg); } }
+
+.cat-btn.mv.mv-j-burrow { animation-name: kfj-bu; transform-origin: 50% 100%; }
+@keyframes kfj-bu { 0%, 100% { transform: none; } 10%, 30%, 50%, 70% { transform: translateX(-2%) scale(1.03, .95); } 20%, 40%, 60% { transform: translateX(2%) scale(.97, 1.04); } 80% { transform: scale(1.05, .9); } 88% { transform: translateY(-2%) scale(.98, 1.03); } }
+
+.cat-btn.mv.mv-j-flywatch { animation-name: kfj-fy; transform-origin: 50% 100%; }
+@keyframes kfj-fy { 0%, 40% { transform: rotate(-5deg); } 20%, 60% { transform: rotate(6deg); } 80% { transform: none; } 90% { transform: scaleY(.98); } 100% { transform: none; } }
+.mvx-j-fly .f { animation: kfj-fly var(--mvd) ease-in-out both; }
+.mvx-j-fly .w { animation: kfj-flap .06s linear infinite alternate; }
+@keyframes kfj-flap { to { transform: scaleY(.4); } }
+@keyframes kfj-fly { 0% { transform: none; } 20% { transform: translate(150px, 40px); } 40% { transform: translate(20px, 80px); } 60% { transform: translate(160px, 10px); } 80% { transform: translate(82px, 30px); } 90%, 100% { transform: translate(82px, 52px); } }
+
+/* ---------- はんのう ---------- */
+.cat-btn.mv.mv-j-nothinghide { animation-name: kfj-nh; transform-origin: 50% 100%; }
+@keyframes kfj-nh { 0%, 100% { transform: none; } 14% { transform: translateX(-4%) translateY(-2%); } 26% { transform: translateX(-6%); } 36%, 92% { transform: translateX(-2%) scale(.98, .9); } }
+.mvx-j-grass .g { transform-origin: 50% 100%; animation: kfj-grow var(--mvd) both; }
+@keyframes kfj-grow { 0% { transform: scaleY(0); } 10%, 100% { transform: none; } }
+
+.cat-btn.mv.mv-j-ownshadow { animation-name: kfj-os; transform-origin: 50% 100%; }
+@keyframes kfj-os { 0%, 26%, 95%, 100% { transform: none; } 32% { transform: scale(1.04, .92); } 40% { transform: translate(14%, -30%) rotate(10deg); } 50% { transform: translate(22%, 0) scale(1.06, .94); } 56%, 62%, 72%, 82% { transform: translate(22%, 0); } 67% { transform: translate(22%, -6%); } }
+.mvx-j-shadow .s { animation: kfj-osh var(--mvd) ease-in-out both; }
+@keyframes kfj-osh { 0%, 6% { transform: none; } 16% { transform: translateX(-26px) scaleX(1.5); } 30% { transform: scaleX(1.2); } 62% { transform: translateX(52px); } 82% { transform: translateX(52px); } 95%, 100% { transform: none; } }
+
+.cat-btn.mv.mv-j-chirp { animation-name: kfj-ch; transform-origin: 30% 100%; }
+@keyframes kfj-ch { 0%, 100% { transform: none; } 10%, 80% { transform: rotate(2deg) scale(1.02); } }
+.cat-btn.mv.mv-j-chirp > .cat { animation: kfj-chat .06s linear calc(var(--mvd) * .12) 30 alternate; }
+@keyframes kfj-chat { to { transform: translateY(-1.2%); } }
+.mvx-j-notes .n { opacity: 0; animation: kfj-rise .9s ease-out .2s 3 both; }
+.mvx-j-notes .n2 { animation-delay: .6s; }
+
+.cat-btn.mv.mv-j-cucumber { animation-name: kfj-cu; transform-origin: 50% 100%; }
+@keyframes kfj-cu { 0%, 30%, 72%, 100% { transform: none; } 34% { transform: scale(1.04, .94); } 46% { transform: translateY(-55%) scale(.96, 1.08); } 56% { transform: translateY(-50%); } 66% { transform: scale(1.08, .9); } 80%, 92% { transform: rotate(-4deg); } }
+.mvx-j-kyuuri .k { animation: kfj-slide var(--mvd) ease-out both; }
+@keyframes kfj-slide { 0% { opacity: 0; transform: translateX(60px); } 20%, 100% { opacity: 1; transform: none; } }
+
+.cat-btn.mv.mv-j-rustle { animation-name: kfj-ru; transform-origin: 50% 100%; }
+@keyframes kfj-ru { 0%, 100% { transform: none; } 6%, 30% { transform: scale(1.02, 1.05); } 40% { transform: translateX(-4%) rotate(-4deg); } 55% { transform: translateX(-6%) rotate(-6deg); } 70%, 88% { transform: translateX(-10%) rotate(-10deg); } }
+.mvx-j-bag .b { transform-origin: 50% 100%; animation: kfj-bag var(--mvd) both; }
+@keyframes kfj-bag { 0%, 16%, 100% { transform: none; } 4% { transform: rotate(-6deg); } 8% { transform: rotate(6deg); } 12% { transform: rotate(-4deg); } }
+.mvx-j-excl { animation-name: kfj-ex; }
+@keyframes kfj-ex { 0%, 4%, 36%, 100% { opacity: 0; } 8%, 30% { opacity: 1; } }
+
+.cat-btn.mv.mv-j-stinkface { animation-name: kfj-sf; transform-origin: 50% 100%; }
+@keyframes kfj-sf { 0%, 100% { transform: none; } 14% { transform: translate(4%, 0) rotate(5deg); } 24% { transform: translate(5%, 1%) rotate(6deg); } 32% { transform: translate(-4%, 0) rotate(-7deg); } 36%, 90% { transform: translate(-3%, 0) rotate(-6deg); } }
+.mvx-j-sock .v { animation: kfj-vap 1s ease-out infinite; }
+@keyframes kfj-vap { 0% { opacity: 0; transform: translateY(6px); } 40% { opacity: 1; } 100% { opacity: 0; transform: translateY(-14px); } }
+
+.cat-btn.mv.mv-j-plip { animation-name: kfj-pl; transform-origin: 50% 70%; }
+@keyframes kfj-pl { 0%, 26%, 36%, 70%, 100% { transform: none; } 30% { transform: scale(1.04, .92); } 44%, 52% { transform: rotate(-6deg); } 48%, 56% { transform: rotate(6deg); } 60% { transform: rotate(-4deg); } 64% { transform: rotate(3deg); } }
+.mvx-j-drop .d { animation: kfj-drp var(--mvd) ease-in both; }
+@keyframes kfj-drp { 0% { opacity: 0; transform: translateY(-60px); } 6% { opacity: 1; } 26% { opacity: 1; transform: none; } 28%, 100% { opacity: 0; } }
+.mvx-j-drop .sp { animation: kfj-spl var(--mvd) both; stroke: #8fd0ff; }
+@keyframes kfj-spl { 0%, 26% { opacity: 0; transform: scale(.5); } 30% { opacity: 1; transform: none; } 40%, 100% { opacity: 0; transform: scale(1.3); } }
+
+.cat-btn.mv.mv-j-staticzap { animation-name: kfj-sz; transform-origin: 50% 100%; }
+@keyframes kfj-sz { 0%, 100% { transform: none; } 28%, 33% { transform: translateX(-8%) rotate(-8deg); } 37% { transform: translate(6%, -10%) rotate(4deg) scale(1.05); } 41% { transform: translate(6%, -6%) rotate(-3deg); } 45% { transform: translate(8%, 0) rotate(3deg); } 50%, 85% { transform: translateX(8%); } }
+.mvx-j-can .z { animation: kfj-zap var(--mvd) both; }
+@keyframes kfj-zap { 0%, 32%, 38%, 48%, 100% { opacity: 0; } 34%, 36%, 40%, 46% { opacity: 1; } }
+.mvx-j-fur { animation-name: kfj-fur; }
+@keyframes kfj-fur { 0%, 33% { opacity: 0; transform: scale(.9); } 36%, 60% { opacity: 1; transform: none; } 70%, 100% { opacity: 0; } }
+
+.cat-btn.mv.mv-j-nothingthere { animation-name: kfj-nt; transform-origin: 50% 100%; }
+@keyframes kfj-nt { 0%, 100% { transform: none; } 15% { transform: translateX(-2%) rotate(-6deg); } 30% { transform: rotate(-6deg); } 50% { transform: rotate(4deg); } 60%, 75% { transform: translateX(2%) rotate(6deg); } 82% { transform: rotate(-2deg); } 90% { transform: scale(1.02, .98); } }
+.mvx-j-trail .p { animation: kfj-march .8s linear infinite; }
+@keyframes kfj-march { to { stroke-dashoffset: -22; } }
+
+.cat-btn.mv.mv-j-doorbell { animation-name: kfj-db; transform-origin: 50% 100%; }
+@keyframes kfj-db { 0%, 8%, 100% { transform: none; } 14% { transform: scale(1.12, .78); } 30%, 70% { transform: translateX(16%) scale(1.14, .74); } 90% { transform: translateX(4%) scale(1.04, .94); } }
+.mvx-j-sweat .s { animation: kfj-swt var(--mvd) both; }
+@keyframes kfj-swt { 0%, 14% { opacity: 0; transform: none; } 22% { opacity: 1; } 80% { opacity: 1; transform: translateY(12px); } 90%, 100% { opacity: 0; } }
+
+.cat-btn.mv.mv-j-blep { animation-name: kfj-bl; transform-origin: 50% 100%; }
+@keyframes kfj-bl { 0%, 40%, 100% { transform: none; } 55%, 90% { transform: rotate(-3deg); } }
+.mvx-j-tongue .t { transform-origin: 50% 0; animation: kfj-tg var(--mvd) both; }
+@keyframes kfj-tg { 0%, 18% { transform: scaleY(0); } 26%, 100% { transform: none; } }
+
+.cat-btn.mv.mv-j-crosseye { animation-name: kfj-ce; transform-origin: 50% 100%; }
+@keyframes kfj-ce { 0%, 45%, 100% { transform: none; } 55%, 75% { transform: translateY(1%) rotate(-2deg) scale(.99, 1.01); } 84%, 92% { transform: rotate(-6deg); } }
+.mvx-j-bfly .f { animation: kfj-bf var(--mvd) ease-in-out both; }
+.mvx-j-bfly .w { animation: kfj-wing .12s linear infinite alternate; }
+@keyframes kfj-wing { to { transform: scaleX(.3); } }
+@keyframes kfj-bf { 0% { transform: translate(110px, -110px); } 15% { transform: translate(60px, -70px); } 30% { transform: translate(20px, -40px); } 45%, 75% { transform: none; } 85% { transform: translate(-40px, -60px); } 100% { transform: translate(-120px, -130px); } }
+.mvx-j-bfly .e { animation: kfj-eye var(--mvd) both; }
+@keyframes kfj-eye { 0%, 46%, 77%, 100% { opacity: 0; } 50%, 74% { opacity: 1; } }
+
+.cat-btn.mv.mv-j-bellyshow { animation-name: kfj-be; transform-origin: 50% 90%; }
+@keyframes kfj-be { 0%, 80%, 100% { transform: none; } 10% { transform: rotate(-10deg); } 22% { transform: rotate(8deg); } 34% { transform: rotate(-8deg); } 46% { transform: rotate(6deg); } 58% { transform: rotate(-4deg); } 70% { transform: rotate(2deg); } }
+.mvx-j-hearts .h { opacity: 0; animation: kfj-hrt 1s ease-out both; }
+@keyframes kfj-hrt { 0% { opacity: 0; transform: scale(.3); } 30% { opacity: 1; transform: translateY(-6px) scale(1.2); } 100% { opacity: 0; transform: translateY(-30px) scale(.9); } }
+
+/* ---------- ねむり ---------- */
+.cat-btn.mv.mv-j-nodoff { animation-name: kfj-nd; transform-origin: 50% 100%; }
+@keyframes kfj-nd { 0%, 48%, 100% { transform: none; } 36% { transform: translateY(4%) rotate(9deg); } 40% { transform: translateY(5%) rotate(10deg); } 42% { transform: translateY(-5%) rotate(-4deg) scale(1.02); } 88% { transform: translateY(4%) rotate(8deg); } 94% { transform: translateY(-2%) rotate(-2deg); } }
+
+.cat-btn.mv.mv-j-dreamtwitch { animation-name: kfj-dt; animation-timing-function: linear; }
+@keyframes kfj-dt { 0%, 22%, 26%, 46%, 50%, 64%, 70%, 100% { transform: none; } 23%, 47%, 65%, 68% { transform: translateY(-2%) rotate(-2deg); } 24.5%, 48.5%, 66.5% { transform: rotate(2deg); } }
+.mvx-j-dream .d { animation: kfj-dr var(--mvd) both; }
+@keyframes kfj-dr { 0%, 6% { opacity: 0; transform: scale(.3); } 16%, 90% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+.mvx-j-dream .fi { animation: kfj-swim .5s ease-in-out infinite alternate; }
+@keyframes kfj-swim { from { transform: translateX(-6px) rotate(-5deg); } to { transform: translateX(6px) rotate(5deg); } }
+
+.cat-btn.mv.mv-j-pawtuck { animation-name: kfj-pt; transform-origin: 50% 100%; }
+@keyframes kfj-pt { 0%, 62%, 100% { transform: none; } 14%, 34% { transform: rotate(-2deg); } 24% { transform: translateY(-1%) rotate(2deg); } 44% { transform: rotate(1deg); } 54% { transform: scale(1.05, .95); } }
+.mvx-j-paws .p { transform-origin: 50% 100%; animation: kfj-tuck var(--mvd) both; }
+@keyframes kfj-tuck { 0%, 15% { transform: none; } 30% { transform: translateX(4px) scaleY(.7); } 50%, 100% { transform: scaleY(0); } }
+
+.cat-btn.mv.mv-j-cushionslide { animation-name: kfj-cs; transform-origin: 50% 100%; }
+@keyframes kfj-cs { 0% { transform: translateY(-9%); } 60% { transform: translate(-10%, -9%) rotate(-3deg); } 66% { transform: translate(-16%, -6%) rotate(-10deg); } 74% { transform: translate(-24%, 0) rotate(-4deg) scale(1.04, .95); } 80%, 92% { transform: translate(-24%, 0); } 100% { transform: none; } }
+
+.cat-btn.mv.mv-j-snotbubble { animation-name: kfj-sb; transform-origin: 50% 100%; }
+@keyframes kfj-sb { 0%, 24%, 50%, 76%, 90%, 100% { transform: none; } 12%, 36%, 64% { transform: scale(1.01, 1.03); } 84% { transform: translateY(-6%) scale(.98, 1.04); } }
+.mvx-j-snot .b { transform-origin: 80% 70%; animation: kfj-snot var(--mvd) ease-in-out both; }
+@keyframes kfj-snot { 0% { transform: scale(.3); } 12% { transform: scale(1.2); } 22% { transform: scale(.6); } 36% { transform: scale(1.6); } 48% { transform: scale(.8); } 64% { transform: scale(2.2); } 76% { transform: scale(1.2); } 82% { opacity: 1; transform: scale(2.8); } 84%, 100% { opacity: 0; transform: scale(3.4); } }
+
+.cat-btn.mv.mv-j-sleeptalk { animation-name: kfj-br; }
+.cat-btn.mv.mv-j-sleeptalk > .cat { animation: kfj-pad .25s ease-in-out calc(var(--mvd) * .2) 8 alternate; }
+@keyframes kfj-pad { to { transform: rotate(-2deg) translateY(-1%); } }
+.mvx-j-talk .t { transform-origin: 30% 100%; animation: kfj-tk var(--mvd) both; }
+@keyframes kfj-tk { 0%, 12% { opacity: 0; transform: scale(.4); } 20%, 80% { opacity: 1; transform: none; } 90%, 100% { opacity: 0; } }
+
+.cat-btn.mv.mv-j-sleeprollover { animation-name: kfj-sr; transform-origin: 50% 90%; }
+@keyframes kfj-sr { 0%, 18%, 82%, 100% { transform: translateY(0) scaleX(1); } 28% { transform: translateY(-6%) scaleX(.1); } 38%, 62% { transform: translateY(0) scaleX(-1); } 72% { transform: translateY(-6%) scaleX(-.1); } }
+
+.cat-btn.mv.mv-j-toobright { animation-name: kfj-tb; transform-origin: 50% 100%; }
+@keyframes kfj-tb { 0%, 12%, 100% { transform: none; } 24% { transform: scale(.96, .94) rotate(-3deg); } 40%, 82% { transform: translateX(-3%) scale(.94, .9) rotate(-5deg); } }
+.mvx-j-sun .s { animation: kfj-spin 5s linear infinite; }
+
+.cat-btn.mv.mv-j-countsheep { animation-name: kfj-br; }
+.mvx-j-sheep .h { opacity: 0; animation: kfj-sheep 1.3s ease-in-out both; }
+@keyframes kfj-sheep { 0% { opacity: 0; transform: translate(30px, 40px); } 10% { opacity: 1; } 50% { transform: translate(-80px, -40px); } 90% { opacity: 1; transform: translate(-190px, 40px); } 100% { opacity: 0; transform: translate(-200px, 40px); } }
+
+.cat-btn.mv.mv-j-sunspot { animation-name: kfj-ss; transform-origin: 50% 100%; }
+@keyframes kfj-ss { 0%, 36%, 94%, 100% { transform: none; } 40% { transform: translate(6%, -3%); } 44% { transform: translateX(12%); } 48% { transform: translate(18%, -3%); } 52%, 78% { transform: translateX(24%); } 82% { transform: translate(16%, -3%); } 86% { transform: translateX(10%); } 90% { transform: translate(4%, -3%); } }
+.mvx-j-spot .s { animation: kfj-spt var(--mvd) ease-in-out both; }
+@keyframes kfj-spt { 0%, 14% { transform: none; } 30%, 58% { transform: translateX(60px); } 74%, 100% { transform: none; } }
+
+.cat-btn.mv.mv-j-chinsink { animation-name: kfj-cn; transform-origin: 50% 100%; }
+@keyframes kfj-cn { 0% { transform: none; } 50% { transform: scale(1.06, .9); } 62%, 100% { transform: scale(1.1, .84); } 66% { transform: scale(1.08, .86); } }
+.mvx-j-lids .l { animation: kfj-lid var(--mvd) both; }
+@keyframes kfj-lid { 0%, 40% { opacity: 0; } 46%, 100% { opacity: 1; } }
+.mvx-j-lids .z { animation: kfj-rise 1s ease-out calc(var(--mvd) * .66) both; }
+
+.cat-btn.mv.mv-j-dreamrun > .cat { animation: kfj-run .07s linear calc(var(--mvd) * .14) 26 alternate; }
+@keyframes kfj-run { to { transform: translateX(-1.5%) rotate(-1deg); } }
+.mvx-j-speed .sl { animation: kfj-flk .14s steps(1) infinite; }
+
+.cat-btn.mv.mv-j-wakeconfused { animation-name: kfj-wc; transform-origin: 50% 100%; }
+@keyframes kfj-wc { 0%, 76%, 100% { transform: none; } 12%, 28% { transform: translateX(-3%) rotate(-6deg); } 40%, 56% { transform: translateX(3%) rotate(6deg); } 66% { transform: rotate(-3deg); } 84% { transform: scale(1.02, .98); } }
+.mvx-j-qq .q1, .mvx-j-qq .q2 { animation: kfj-pop var(--mvd) both; }
+.mvx-j-qq .q2 { animation-delay: calc(var(--mvd) * .3); }

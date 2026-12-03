@@ -2199,3 +2199,111 @@ html.mvp-bigbang #app { transform-origin: 50% 50vh; animation: mvp-bigbang var(-
 .info-row .chip { order: 2; }
 .info-row .saijiki-tag { order: 3; margin-left: auto; }
 @media (max-width: 340px) { .top .weather-pill .w-pop { display: none; } }
+
+/* やめるときのメモ（設定の下） */
+.quit-memo { margin: 8px 0 14px; border: 3px solid #2b2b2b; border-radius: 16px; background: #fff; padding: 10px 14px; }
+.quit-memo summary { font-weight: 800; font-size: 16px; cursor: pointer; }
+.quit-memo ol { margin: 10px 0 4px; padding-left: 1.3em; font-size: 15px; line-height: 1.7; }
+.quit-memo li { margin-bottom: 8px; }
+
+/* ===== 文字を大きく（2026-12-03）：目にやさしく。小さい字は 14〜16px 以上に ===== */
+/* 上のボタン（カレンダー・メモ・ToDo・家計簿）：字を大きく太く、横いっぱいに広げて押しやすく */
+.top .top-buttons { display: flex; flex: 1 0 100%; gap: 8px; justify-content: stretch; }
+.top .top-buttons .icon-btn {
+  flex: 1 1 auto; max-width: none; min-width: 0; min-height: 50px;
+  padding: 10px 6px; font-size: 18px; font-weight: 800; letter-spacing: 0; line-height: 1.2;
+}
+@media (max-width: 400px) { .top .top-buttons { gap: 7px; } .top .top-buttons .icon-btn { padding: 10px 4px; } }
+@media (max-width: 340px) { .top .top-buttons { gap: 5px; } .top .top-buttons .icon-btn { font-size: 16px; padding: 9px 2px; min-height: 46px; } }
+
+/* 日付・天気・行事・歳時記 */
+.weather-pill { font-size: 15px; }
+.weather-pill b { font-size: 18px; }
+.weather-pill .w-pop { font-size: 14px; }
+.weather-pill small { font-size: 14px; }
+.chip, .info-row .chip { font-size: 15px; }
+.saijiki-tag { font-size: 15px; }
+.info-row .date { font-size: 18px; }
+
+/* ニュースの帯と一覧 */
+.nb-label { font-size: 15px; }
+.nt-cat { font-size: 14px; }
+.nt-item, .stage .nt-item { font-size: 16px; }
+.nl-head { font-size: 15px; }
+.nl-title { font-size: 17px; }
+.nl-meta { font-size: 14px; }
+
+/* ホームのカード */
+.sub { font-size: 16px; }
+.card-row .sub, .card-row .total-card .sub { font-size: 15px; }
+.card-row .steps small { font-size: 16px; }
+.week-bars .d { font-size: 14px; }
+.mk-time, .mg-more { font-size: 14px; }
+.mt-name, .mt-chg { font-size: 14px; letter-spacing: 0; }
+.ml-sub, .ml-price small { font-size: 14px; }
+.ml-name, .ml-chg, .ml-head { font-size: 15px; }
+
+/* カレンダー：日付の数字はマスに入るだけ大きく */
+.cal-week { font-size: 15px; font-weight: 800; }
+.day { aspect-ratio: 1 / 1.35; font-size: clamp(16px, 5vw, 20px); font-weight: 800; }
+.day .n { font-size: 1em; line-height: 1.1; }
+.day .s { font-size: min(15px, calc((100vw - 64px) / 23)); line-height: 1.15; letter-spacing: -0.04em; font-weight: 700; }
+.memo-steps { font-size: 15px; }
+.memo-hint { font-size: 15px; }
+.memo-head { font-size: 17px; }
+@media (max-width: 360px) { .memo-head { font-size: 16px; } }
+
+/* メモ・ToDo */
+.mm-date { font-size: 15px; }
+.mm-tag { font-size: 14px; }
+.mm-text { font-size: 17px; }
+.mm-empty, .td-empty { font-size: 16px; }
+.mm-count { font-size: 15px; }
+.mm-add, .me-g, .tp-add { font-size: 16px; }
+.me-date { font-size: 15px; }
+.me-cal { font-size: 16px; }
+.tt-tab { font-size: 16px; }
+.tt-n { font-size: 14px; }
+.td-text { font-size: 17px; }
+.td-check { font-size: 17px; }
+.tp-label { font-size: 14px; }
+.tp-x { font-size: 15px; }
+.tp-toggle { font-size: 15px; }
+.tp-arrow { font-size: 12px; }
+.tg-btn { font-size: 15px; }
+
+/* 設定 */
+.field, .field-title { font-size: 16px; }
+.small { font-size: 16px; }
+.backup-last, .backup-undo { font-size: 15px; }
+@media (max-width: 360px) { .backup-btns .small { font-size: 15px; } }
+.url { font-size: 14px; }
+textarea { font-size: 15px; }
+.settings-link { font-size: 16px; }
+
+/* 天気 */
+.ww-day small { font-size: 14px; }
+.ww-label, .ww-day .ww-label { font-size: 15px; }
+.ww-pop { font-size: 15px; white-space: nowrap; min-width: 0; }
+.ww-temp { white-space: nowrap; }
+.ww-arrow { font-size: 13px; }
+.wh-time { font-size: 15px; }
+.wh-temp { font-size: 18px; }
+.wh-pop { font-size: 14px; }
+
+/* 今日の暦 */
+.sj-label { font-size: 15px; }
+.sj-today { font-size: 14px; }
+.sj-name small, .sj-yomi { font-size: 16px; }
+.sj-box .sj-mean { font-size: 17px; }
+.sj-box .sj-date { font-size: 15px; }
+
+/* トースト */
+.toast { font-size: 16px; }
+
+/* 上のボタンの縦の余白を半分に（2026-12-03） */
+.top .top-buttons .icon-btn { min-height: 0; padding-top: 5px; padding-bottom: 5px; }
+@media (max-width: 340px) { .top .top-buttons .icon-btn { padding-top: 4px; padding-bottom: 4px; } }
+
+/* これまでの道のり：「東京から〜」は小さめにして、縦に場所をとらない（2026-12-03） */
+#totalNote { font-size: 12px; line-height: 1.35; margin-top: 2px; }

@@ -1,0 +1,140 @@
+/* 派手な動き 第6弾（moves-h）：ファンタジー・神話・昔話・美術のパロディ（画面ぜんたい）30種
+   ねこ：.cat-btn.mv-h-〇〇 ／ ステージ：.stage.mvs-h-〇〇 ／ ページ：html.mvp-h-〇〇 ／ おまけ：.mv-extra.mvx-h-〇〇
+   キーフレームは kfh- ではじめる。景色は 1枚の SVG。動く <g> は --d（始まる時刻）と --t（長さ）で動かす */
+
+/* ---- 共通 ---- */
+.mvx-h-sc { inset: 0; overflow: hidden; opacity: 0; animation: kfh-sc var(--mvd) linear both; }
+.mv-extra.mvx-h-sc > svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: hidden; }
+.mvx-h-sc g[class*="mvx-h-"], .mvx-h-sc path[class*="mvx-h-"] { transform-box: fill-box; transform-origin: 50% 50%; }
+.mvx-h-sc text:not([font-family]) { font-family: var(--pop); font-weight: 900; }
+.mvx-h-sc text[font-family] { font-weight: 700; }
+.mvx-fixed.mvx-h-fw { z-index: 46; }
+@keyframes kfh-sc { 0% { opacity: 0; } 5%, 93% { opacity: 1; } 100% { opacity: 0; } }
+/* その動きだけの動き（動きの長さいっぱい） */
+.mvx-h-L { animation: var(--k) var(--mvd) linear both; }
+/* 出てくる（--d 秒後に、--t 秒で） */
+.mvx-h-pop, .mvx-h-up, .mvx-h-dn, .mvx-h-lf, .mvx-h-rt, .mvx-h-in, .mvx-h-gr, .mvx-h-gd, .mvx-h-gx, .mvx-h-out, .mvx-h-boom, .mvx-h-zap, .mvx-h-smk {
+  animation: kfh-pop var(--t, .6s) cubic-bezier(.3, 1.4, .5, 1) var(--d, 0s) both;
+}
+.mvx-h-up { animation-name: kfh-up; }
+.mvx-h-dn { animation-name: kfh-dn; }
+.mvx-h-lf { animation-name: kfh-lf; }
+.mvx-h-rt { animation-name: kfh-rt; }
+.mvx-h-in { animation-name: kfh-in; animation-timing-function: ease; }
+.mvx-h-out { animation-name: kfh-out; animation-timing-function: ease-in; }
+.mvx-h-sc g.mvx-h-gr { transform-origin: 50% 100%; animation-name: kfh-gy; }
+.mvx-h-sc g.mvx-h-gd { transform-origin: 50% 0; animation-name: kfh-gy; }
+.mvx-h-sc g.mvx-h-gx { transform-origin: 0 50%; animation-name: kfh-gx; }
+.mvx-h-boom { --t: .7s; animation-name: kfh-boom; animation-timing-function: ease-out; }
+.mvx-h-zap { --t: .8s; animation-name: kfh-zap; animation-timing-function: linear; }
+.mvx-h-smk { --t: 1.2s; animation-name: kfh-smk; animation-timing-function: ease-out; }
+@keyframes kfh-pop { 0% { transform: scale(0); } }
+@keyframes kfh-up { 0% { transform: translateY(var(--y, 150px)); } }
+@keyframes kfh-dn { 0% { transform: translateY(calc(var(--y, 150px) * -1)); } }
+@keyframes kfh-lf { 0% { transform: translateX(-110px); } }
+@keyframes kfh-rt { 0% { transform: translateX(110px); } }
+@keyframes kfh-in { 0% { opacity: 0; } }
+@keyframes kfh-out { to { opacity: 0; transform: scale(.5); } }
+@keyframes kfh-gy { 0% { transform: scaleY(0); } }
+@keyframes kfh-gx { 0% { transform: scaleX(0); } }
+@keyframes kfh-boom { 0% { opacity: 1; transform: scale(0); } 30% { opacity: 1; transform: scale(1.2); } 100% { opacity: 0; transform: scale(1.5); } }
+@keyframes kfh-zap { 0%, 100% { opacity: 0; } 10%, 30%, 50% { opacity: 1; } 20%, 40% { opacity: .2; } }
+@keyframes kfh-smk { 0% { opacity: 0; transform: translateY(4px) scale(.4); } 30% { opacity: 1; } 100% { opacity: 0; transform: translate(6px, -14px) scale(1.4); } }
+/* 線を描く（pathLength=1） */
+.mvx-h-dr { stroke-dasharray: 1; stroke-dashoffset: 1; animation: kfh-dr var(--t, 1s) ease-in-out var(--d, 0s) both; }
+@keyframes kfh-dr { to { stroke-dashoffset: 0; } }
+/* ずっと動く */
+.mvx-h-bob { animation: kfh-bob var(--t, .9s) ease-in-out infinite alternate; }
+.mvx-h-sw { animation: kfh-sw var(--t, 1.4s) ease-in-out infinite alternate; }
+.mvx-h-cyp { animation: kfh-sw2 var(--t, 1.6s) ease-in-out infinite alternate; }
+.mvx-h-wob { animation: kfh-wob var(--t, .9s) ease-in-out infinite alternate; }
+.mvx-h-spin { animation: kfh-spin var(--t, 4s) linear infinite; }
+.mvx-h-tw { animation: kfh-tw var(--t, .8s) ease-in-out infinite alternate; }
+.mvx-h-pulse { animation: kfh-pls var(--t, 1s) ease-in-out infinite alternate; }
+.mvx-h-flk { animation: kfh-flk var(--t, .25s) ease-in-out infinite alternate; }
+.mvx-h-flow { animation: kfh-flow 1.2s linear infinite; }
+.mvx-h-bub { animation: kfh-bub var(--t, 2s) linear infinite; }
+.mvx-h-rip { animation: kfh-rip 1.6s linear infinite; }
+.mvx-h-mist { animation: kfh-mist var(--t, 3s) ease-in-out infinite alternate; }
+.mvx-h-pull { animation: kfh-pull .5s ease-in-out infinite alternate; }
+.mvx-h-sc g.mvx-h-wgl { --s: 1; transform-origin: 100% 100%; animation: kfh-wg var(--t, .4s) ease-in-out infinite alternate; }
+.mvx-h-sc g.mvx-h-wgr { --s: -1; transform-origin: 0 100%; animation: kfh-wg var(--t, .4s) ease-in-out infinite alternate; }
+@keyframes kfh-bob { from { transform: translateY(-1.5px); } to { transform: translateY(1.5px); } }
+@keyframes kfh-sw { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
+@keyframes kfh-sw2 { from { transform: rotate(-2deg); } to { transform: rotate(2deg); } }
+@keyframes kfh-wob { from { transform: skewX(-5deg) scaleY(1.04); } to { transform: skewX(5deg) scaleY(.96); } }
+@keyframes kfh-spin { to { transform: rotate(360deg); } }
+@keyframes kfh-tw { from { opacity: .25; } }
+@keyframes kfh-pls { from { transform: scale(.88); } to { transform: scale(1.08); } }
+@keyframes kfh-flk { from { transform: scale(.9, .85); opacity: .85; } to { transform: scale(1.05, 1.1); opacity: 1; } }
+@keyframes kfh-flow { to { stroke-dashoffset: -11; } }
+@keyframes kfh-bub { 0% { transform: none; opacity: 0; } 10% { opacity: 1; } 100% { transform: translateY(-120px); opacity: 0; } }
+@keyframes kfh-rip { 0% { transform: translateY(-10px); opacity: 0; } 30%, 70% { opacity: 1; } 100% { transform: translateY(40px); opacity: 0; } }
+@keyframes kfh-mist { to { transform: translateX(8px); } }
+@keyframes kfh-pull { to { transform: translateY(3px); } }
+@keyframes kfh-wg { from { transform: rotate(calc(var(--s) * 22deg)); } to { transform: rotate(calc(var(--s) * -16deg)); } }
+
+/* ---- 1. 鳥獣戯画 ---- */
+@keyframes kfh-cjpan { 0%, 8% { transform: none; } 92%, 100% { transform: translateX(-205px); } }
+/* ---- 5. 馬上槍試合 ---- */
+@keyframes kfh-joA { 0%, 4% { transform: translateX(-110px); } 42% { transform: none; } 48%, 100% { transform: translateX(-8px); } }
+@keyframes kfh-joB { 0%, 4% { transform: translateX(110px); } 42% { transform: none; } 50%, 100% { transform: translateX(8px); } }
+@keyframes kfh-joD { 0%, 43% { transform: none; } 60% { transform: translate(30px, -90px) rotate(400deg); } 100% { transform: translate(50px, -260px) rotate(900deg); } }
+/* ---- 6. ドラゴン ---- */
+@keyframes kfh-hdk { 0%, 52% { transform: none; } 58%, 72% { transform: translateX(22px); } 82%, 100% { transform: translateX(-30px); } }
+/* ---- 7. 浦島太郎 ---- */
+@keyframes kfh-urswim { 0% { transform: translate(-100px, 20px); } 20% { transform: translate(-40px, 6px); } 40%, 100% { transform: none; } }
+@keyframes kfh-urlid { 0%, 60% { transform: none; } 66% { transform: translate(4px, -30px) rotate(40deg); } 100% { transform: translate(10px, -80px) rotate(120deg); opacity: 0; } }
+@keyframes kfh-ursmoke { 0%, 60% { transform: scale(0); opacity: 0; } 64% { transform: scale(.6); opacity: 1; } 74% { transform: scale(1.1); opacity: 1; } 86%, 100% { transform: scale(1.35); opacity: 0; } }
+/* ---- 8. かぐや姫 ---- */
+@keyframes kfh-kgcat { 0%, 66% { transform: none; } 92%, 100% { transform: translate(26px, -90px) scale(.4); } }
+@keyframes kfh-kgtop { 0%, 31% { transform: none; } 40% { transform: translate(10px, 6px) rotate(8deg); } 58%, 100% { transform: translate(40px, 300px) rotate(50deg); } }
+@keyframes kfh-kgslash { 0%, 27% { opacity: 0; transform: scaleX(0); } 30% { opacity: 1; transform: scaleX(1); } 36%, 100% { opacity: 0; transform: scaleX(1); } }
+/* ---- 9. ランプの魔人 ---- */
+@keyframes kfh-gnrub { 0%, 4% { transform: none; } 7%, 13%, 19% { transform: rotate(-6deg); } 10%, 16% { transform: rotate(6deg); } 22% { transform: rotate(4deg); } 26%, 100% { transform: none; } }
+/* ---- 10. しかけ絵本 ---- */
+@keyframes kfh-pbfold { 0%, 68% { transform: none; } 74%, 100% { transform: scaleY(0); } }
+@keyframes kfh-pbpage { 0%, 60% { opacity: 0; transform: none; } 61% { opacity: 1; transform: none; } 72% { opacity: 1; transform: scaleX(-1); } 76%, 100% { opacity: 0; transform: scaleX(-1); } }
+/* ---- 12. 砂時計 ---- */
+@keyframes kfh-hgflip { 0%, 60% { transform: none; } 70%, 100% { transform: rotate(180deg); } }
+@keyframes kfh-hgtop { 0%, 4% { transform: none; } 58%, 100% { transform: scaleY(.12); } }
+@keyframes kfh-hgstream { 0%, 4% { opacity: 0; } 6%, 56% { opacity: 1; } 60%, 100% { opacity: 0; } }
+@keyframes kfh-hgpile { 0%, 4% { transform: scaleY(0); } 58%, 100% { transform: scaleY(1); } }
+@keyframes kfh-hgcat { 0%, 4% { transform: none; } 58%, 100% { transform: translateY(-10px); } }
+/* ---- 13. 豆の木 ---- */
+@keyframes kfh-bsclimb { 0%, 20% { transform: none; } 40% { transform: translate(10px, -40px); } 60% { transform: translate(-6px, -85px); } 82%, 100% { transform: translate(4px, -140px); } }
+@keyframes kfh-bsegg { 0%, 70% { transform: translateY(-230px); } 84% { transform: translateY(0) rotate(540deg); } 88% { transform: translateY(-8px) rotate(560deg); } 92%, 100% { transform: translateY(0) rotate(580deg); } }
+/* ---- 14. 桃太郎 ---- */
+@keyframes kfh-mmfloat { 0% { transform: translateY(-130px) scale(.45); } 20% { transform: translateY(-50px) scale(.75); } 40%, 100% { transform: none; } }
+@keyframes kfh-mmcat { 0%, 49% { opacity: 0; transform: translateY(10px) scale(.3); } 50% { opacity: 1; } 56% { transform: translateY(-22px) scale(1.15); } 62%, 100% { opacity: 1; transform: none; } }
+@keyframes kfh-mmL { 0%, 49% { transform: none; } 56%, 100% { transform: translate(-14px, 4px) rotate(-35deg); } }
+@keyframes kfh-mmR { 0%, 49% { transform: none; } 56%, 100% { transform: translate(14px, 4px) rotate(35deg); } }
+@keyframes kfh-mmlf { 0%, 49% { transform: none; } 60%, 100% { transform: translateY(-20px) rotate(30deg); opacity: 0; } }
+/* ---- 15. ラプンツェル ---- */
+@keyframes kfh-rpclimb { 0%, 36% { opacity: 0; transform: none; } 38% { opacity: 1; } 60% { transform: translate(-2px, -50px); } 84%, 100% { opacity: 1; transform: translateY(-100px); } }
+/* ---- 18. 叫び ---- */
+@keyframes kfh-scsky { to { transform: translateX(50px); } }
+@keyframes kfh-scsea { to { transform: translateX(60px); } }
+/* ---- 19. キュビスム ---- */
+@keyframes kfh-cub { 0%, 22% { transform: none; } 36%, 100% { transform: translate(var(--fx), var(--fy)) rotate(var(--fr)); } }
+/* ---- 20. モンドリアン ---- */
+@keyframes kfh-mdcat { 0%, 58% { transform: none; } 62% { transform: scale(1.25, .7); } 66% { transform: scale(.85, 1.2); } 70%, 100% { transform: scale(1.05, .95); } }
+/* ---- 22. ギリシャの壺 ---- */
+@keyframes kfh-frz { to { transform: translateX(-264px); } }
+/* ---- 24. 海図 ---- */
+@keyframes kfh-smship { to { transform: translate(40px, -60px); } }
+/* ---- 26. 剣 ---- */
+@keyframes kfh-xcsw { 0%, 30% { transform: none; } 33%, 39%, 45% { transform: translateY(-3px); } 36%, 42%, 48% { transform: translateY(1px); } 56% { transform: translateY(-6px); } 60% { transform: translateY(-62px); } 64%, 100% { transform: translateY(-58px); } }
+/* ---- 27. かさじぞう ---- */
+@keyframes kfh-kjhop { 0%, 28%, 34%, 44%, 50%, 60%, 66%, 100% { transform: none; } 31%, 47%, 63% { transform: translateY(-6px); } }
+.mvx-h-snow { position: absolute; inset: 0; background: radial-gradient(circle, #fff 0 1.5px, #0000 2px) 0 0 / 34px 34px, radial-gradient(circle, #fffc 0 1px, #0000 1.5px) 17px 11px / 22px 22px; animation: kfh-snow 2.4s linear infinite; }
+@keyframes kfh-snow { to { background-position: 10px 102px, 6px 77px; } }
+/* ---- 29. イカロス ---- */
+@keyframes kfh-icsun { 0%, 48% { transform: none; } 56% { transform: scale(1.25); } 100% { transform: scale(1.15); } }
+@keyframes kfh-icfly { 0% { transform: translateY(40px); } 46% { transform: translateY(-70px); } 54% { transform: translateY(-76px); } 84%, 100% { transform: translateY(40px); } }
+@keyframes kfh-icwing { 0%, 52% { transform: none; } 62%, 100% { transform: scaleY(.6); } }
+@keyframes kfh-icf { 0%, 54% { opacity: 0; transform: none; } 56% { opacity: 1; } 100% { opacity: 1; transform: translate(var(--fx), 160px) rotate(var(--fr)); } }
+/* ---- 30. トロイの木箱 ---- */
+@keyframes kfh-trroll { 0% { transform: translateX(-110px); } 34% { transform: none; } 38% { transform: translateX(-3px); } 42%, 100% { transform: none; } }
+@keyframes kfh-trhatch { 0%, 40% { transform: none; } 46%, 100% { transform: scaleY(.15); } }
+@keyframes kfh-trout { 0%, 46% { opacity: 0; transform: scale(.3); } 50% { opacity: 1; transform: translate(calc(var(--tx) * .5), -14px); } 58%, 100% { opacity: 1; transform: translate(var(--tx), var(--ty)); } }

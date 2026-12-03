@@ -20,6 +20,14 @@
   <link rel="stylesheet" href="moves-b.css">
   <link rel="stylesheet" href="moves-c.css">
   <link rel="stylesheet" href="moves-d.css">
+  <link rel="stylesheet" href="moves-e.css">
+  <link rel="stylesheet" href="moves-f.css">
+  <link rel="stylesheet" href="moves-g.css">
+  <link rel="stylesheet" href="moves-h.css">
+  <link rel="stylesheet" href="moves-i.css">
+  <link rel="stylesheet" href="moves-j.css">
+  <link rel="stylesheet" href="kakeibo.css">
+  <link rel="stylesheet" href="sync.css">
 </head>
 <body>
   <div id="app">
@@ -30,6 +38,7 @@
         <button class="icon-btn" id="openDiary" aria-label="おさんぽカレンダー">カレンダー</button>
         <button class="icon-btn" id="openMemo" aria-label="メモの一覧">メモ</button>
         <button class="icon-btn" id="openTodo" aria-label="ToDoリスト">ToDo</button>
+        <button class="icon-btn" id="openKakeibo" aria-label="家計簿">家計簿</button>
       </div>
     </header>
     <div class="info-row">
@@ -77,6 +86,17 @@
         <p class="sub" id="totalNote"></p>
       </section>
     </div>
+
+    <!-- 家計簿（押すと家計簿、＋で入力） -->
+    <section class="card kk-card" id="kakeiboCard" role="button" tabindex="0" aria-label="家計簿をひらく">
+      <div class="kk-card-main">
+        <p class="card-label">家計簿</p>
+        <p class="kk-card-line"><span class="kk-card-k">今月の支出</span><span class="kk-card-num"><span id="kkCardOut">0</span><small>円</small></span></p>
+        <p class="sub kk-card-sub" id="kkCardSub"></p>
+        <div class="kk-bar" id="kkCardBar" hidden><i></i></div>
+      </div>
+      <button class="kk-plus" id="kkCardPlus" aria-label="家計簿に記録する">＋</button>
+    </section>
 
     <section class="card market-card" id="marketCard" hidden>
       <div class="market-head"><span class="card-label">マーケット</span><span class="mk-time" id="marketTime"></span></div>
@@ -224,6 +244,9 @@
       <label class="field">ねこのお誕生日（あれば）
         <input id="catBirthday" type="date">
       </label>
+      <label class="kk-switch-row">マーケットを表示
+        <input type="checkbox" id="showMarket" class="kk-switch" role="switch">
+      </label>
       <hr>
       <p class="field-title">歩数を手で入れる</p>
       <div class="row">
@@ -249,11 +272,144 @@
         <button class="small ghost" id="backupRestore">もどす</button>
       </div>
       <textarea id="backupText" rows="3" placeholder="ここにバックアップの文字を貼ります"></textarea>
+      <!-- サーバーに自動バックアップ（firebase-config.js に設定があるときだけ sync.js が出す） -->
+      <div class="sync-box" id="syncBox" hidden></div>
       <hr>
       <p class="field-title">ショートカット用のURL</p>
       <p class="sub">ショートカットの「URLを開く」にはこのURLの後ろに歩数をつけます。</p>
       <code class="url" id="baseUrl"></code>
+      <hr>
+      <!-- このアプリをやめるときのメモ（ひらくと読める） -->
+      <details class="quit-memo">
+        <summary>このアプリをやめるときのメモ</summary>
+        <p class="sub">お金のかかる契約はないので、解約の手続きはいりません。やめるときは、上から順に。</p>
+        <ol>
+          <li><b>記録を残したいなら</b>：先に上の「ファイルに保存」で控えを取っておく</li>
+          <li><b>2人のiPhone</b>：ホーム画面のてんぷるのアイコンを長押し →「ブックマークを削除」。スマホの中の記録もいっしょに消えます</li>
+          <li><b>ショートカット</b>：歩数・30日ぶん・レシートのショートカットを長押し →「削除」。オートメーションを作っていれば、それも削除</li>
+          <li><b>Firebase（サーバーの控え）</b>：console.firebase.google.com → tekuteku-temple → 歯車の「設定」→「全般」→ いちばん下の「プロジェクトを削除」。控えとログイン情報がまとめて消えます</li>
+          <li><b>GitHub（アプリの置き場所）</b>：github.com の acre-iijima/tekuteku-temple → Settings → いちばん下の「Delete this repository」。アプリの公開と、ニュースの自動取得も止まります</li>
+          <li><b>Googleでログインした人</b>：Googleアカウントの「セキュリティ」→「サードパーティ製のアプリとサービス」で tekuteku-temple を見つけて、アクセスを削除</li>
+        </ol>
+      </details>
       <button class="close" data-close>とじる</button>
+    </div>
+  </div>
+
+  <!-- 家計簿 -->
+  <div class="sheet" id="kakeiboSheet" hidden>
+    <div class="sheet-inner">
+      <div class="sheet-head" id="kkMonthNav">
+        <button class="nav" id="kkPrev" aria-label="前の月">‹</button>
+        <h2 id="kkMonth"></h2>
+        <button class="nav" id="kkNext" aria-label="次の月">›</button>
+      </div>
+      <div class="kk-tabs-row">
+        <div class="todo-tabs kk-tabs" id="kkTabs">
+          <button class="tt-tab on" data-tab="sum">まとめ</button>
+          <button class="tt-tab" data-tab="list">一覧</button>
+          <button class="tt-tab" data-tab="set">設定</button>
+        </div>
+        <button class="kk-add" id="kkAdd" aria-label="記録する">＋</button>
+      </div>
+      <div id="kkSum"></div>
+      <div id="kkList" hidden>
+        <div class="row mm-search-row">
+          <input id="kkSearch" type="search" enterkeyhint="search" autocomplete="off" placeholder="🔍 さがす（メモ・金額など）">
+        </div>
+        <p class="mm-count" id="kkCount"></p>
+        <ul class="kk-list" id="kkEntries"></ul>
+      </div>
+      <div id="kkSet" hidden>
+        <p class="field-title">1か月の予算（支出）</p>
+        <div class="row kk-budget-in">
+          <input id="kkBudget" type="text" inputmode="numeric" autocomplete="off" placeholder="なし（入れなくてOK）">
+          <span class="kk-unit">円</span>
+        </div>
+        <hr>
+        <p class="field-title">固定費（毎月、その日になったら自動で入ります）</p>
+        <ul class="kk-list" id="kkFixedList"></ul>
+        <p class="sub" id="kkFxHint" hidden>押すと、なおせます。</p>
+        <div class="kk-fx-form">
+          <input id="kkFxName" type="text" maxlength="20" placeholder="名前（家賃・スマホ代など）">
+          <div class="row">
+            <select id="kkFxCat" aria-label="カテゴリ"></select>
+            <select id="kkFxDay" aria-label="毎月の日"></select>
+          </div>
+          <div class="row">
+            <input id="kkFxAmount" type="text" inputmode="numeric" autocomplete="off" placeholder="金額">
+            <span class="kk-unit">円</span>
+            <button class="small" id="kkFxAdd">登録</button>
+            <button class="small ghost" id="kkFxCancel" hidden>やめる</button>
+          </div>
+        </div>
+        <hr>
+        <p class="field-title">カテゴリ</p>
+        <div class="kk-seg kk-seg-cat">
+          <button id="kkCatOut" class="on">支出</button><button id="kkCatIn">収入</button>
+        </div>
+        <p class="sub">絵文字と名前を書きかえたり、↑↓で並べかえたりできます。</p>
+        <div class="tg-list" id="kkCatList"></div>
+        <button class="small kk-center" id="kkCatNew">＋ カテゴリを足す</button>
+        <hr>
+        <p class="field-title">📌 よく使う</p>
+        <div class="kk-pin-list" id="kkPinList"></div>
+        <hr>
+        <p class="field-title">CSVで書き出す</p>
+        <div class="backup-btns">
+          <button class="small" id="kkCsvMonth">この月</button>
+          <button class="small ghost" id="kkCsvAll">ぜんぶ</button>
+        </div>
+        <p class="sub">共有の画面から「“ファイル”に保存」や、Numbersで開けます。</p>
+      </div>
+      <button class="close" data-close>とじる</button>
+    </div>
+  </div>
+
+  <!-- 家計簿：入力 -->
+  <div class="sheet" id="kkEntrySheet" hidden>
+    <div class="sheet-inner kk-entry">
+      <div class="kk-entry-head">
+        <div class="kk-seg" role="group" aria-label="支出か収入か">
+          <button id="kkTypeOut" class="on">支出</button><button id="kkTypeIn">収入</button>
+        </div>
+        <label class="kk-date"><span id="kkDateText"></span><input id="kkDate" type="date" aria-label="日付をかえる"></label>
+        <button class="kk-x" data-close aria-label="とじる">×</button>
+      </div>
+      <div class="kk-edit-row">
+        <span class="kk-edit-title" id="kkEntryTitle"></span>
+        <button class="kk-icon-btn" id="kkPinThis" aria-label="よく使うに入れる">📌</button>
+        <button class="kk-icon-btn" id="kkDelete" aria-label="この記録を消す">🗑</button>
+      </div>
+      <div class="kk-amount empty" id="kkAmountBox">
+        <span class="kk-yen">¥</span><span class="kk-amount-n" id="kkAmount">0</span>
+        <button class="kk-clear" id="kkClear" aria-label="金額を消す" hidden>クリア</button>
+      </div>
+      <input id="kkMemo" class="kk-memo" type="text" maxlength="40" enterkeyhint="done" autocomplete="off" placeholder="メモ（お店の名前など・なくてOK）">
+      <p class="kk-pin-label" id="kkPinLabel" hidden>📌 よく使う（押すとすぐ記録）</p>
+      <div class="kk-pins" id="kkPins" hidden></div>
+      <p class="kk-hint" id="kkHint"></p>
+      <div class="kk-cats" id="kkCats"></div>
+      <div class="kk-keys" id="kkKeys">
+        <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+        <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+        <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+        <button data-k="00">00</button><button data-k="0">0</button><button data-k="back" aria-label="1文字消す">⌫</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- サーバーの控えを戻すか、たずねる（sync.js） -->
+  <div class="sheet" id="syncAskSheet" hidden>
+    <div class="sheet-inner sync-ask-sheet">
+      <p class="sync-ask-icon" aria-hidden="true">☁</p>
+      <h2 id="syncAskTitle">サーバーのデータを戻しますか？</h2>
+      <p class="sub center" id="syncAskText"></p>
+      <div class="backup-btns">
+        <button class="small" id="syncAskYes">戻す</button>
+        <button class="small ghost" id="syncAskNo">戻さない</button>
+      </div>
+      <button class="close" data-close>あとで</button>
     </div>
   </div>
 
@@ -269,6 +425,15 @@
   <script src="moves-b.js"></script>
   <script src="moves-c.js"></script>
   <script src="moves-d.js"></script>
+  <script src="moves-e.js"></script>
+  <script src="moves-f.js"></script>
+  <script src="moves-g.js"></script>
+  <script src="moves-h.js"></script>
+  <script src="moves-i.js"></script>
+  <script src="moves-j.js"></script>
+  <script src="kakeibo.js"></script>
+  <script src="firebase-config.js"></script>
   <script src="app.js"></script>
+  <script src="sync.js"></script>
 </body>
 </html>
