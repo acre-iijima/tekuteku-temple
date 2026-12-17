@@ -1,6 +1,55 @@
 {
- "updatedAt": "2026-12-17T14:15:06.643Z",
+ "updatedAt": "2026-12-17T19:14:56.821Z",
  "items": [
+  {
+   "cat": "経済",
+   "title": "米商務長官が公聴会に エヌビディア先端半導体う回輸出疑惑で",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wZENtYmo4SzFlNDk4VnJmM2hkZGs0Qk9NbW5JTkZqNVVyTG9XN0tfdVpVb0gwa280MUp3S3puSzk3OVgyMlQwTmdVbVZ6U25DbkgyUXhkMWFmSzZ1cFJj?oc=5",
+   "source": "NHKニュース",
+   "time": "2026-12-17T15:42:15.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "米国株、ダウ続伸で始まる 半導体や大型ハイテクに買い",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SaHBOVUlGZFp6dGc1UE9QX3Rvc2JYRkhUTnRPV0RmenlGLVVrcmVPRGNic0w0QjNCeTE4YjI0Y3VtaWVkR3RRR0FjZWlZZU95NFRNMXBfWU5IZGZZZ3p4ZlFzNjNDQV9zNks5QQ?oc=5",
+   "source": "日本経済新聞",
+   "time": "2026-12-17T15:04:09.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "特急「サンダーバード」廃止へ 北陸新幹線大阪延伸でJR西が方針",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JckNEdHlPbkxwdF9NOGVjSzRIa1JfZEFWV2FscTQybi0xNmEtcjVvWWY2U29CUHdUZXA0NllHbTZvWXMzSkMwUTZBc3BBd3gtdzVYeXFLWktVRVN6amc?oc=5",
+   "source": "新潟日報",
+   "time": "2026-12-17T15:00:00.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "日本、5600億円支援 ウクライナに世銀通じ（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaam92aTZ0WEt2T3FLWDhfb2JwWkF3aDJBV0pvbk5FV0NFNHFJaUJsOE9hRXE2VlFZUXpsTkpya0RsYXpRRUo4dWVZWHBtaTFsSEFPN1dURk9hOTNBeUlqam5FS3NUa3lpMDRnbm1PX2lqRktxQm83bzZUTXUyOTQ?oc=5",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-17T14:46:44.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "JR山手線 運転再開",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BNkVPcXRWT2t0Zjh0X3NMRUllOHM4QVNjSHlwRnJhdmtEbzRuYUM5UkJpWkFUaFVaQjh4clVKbVBseVd4U2thb1VnNDhTVXV2QmpVUUd1TU0zZVNOMzFF?oc=5",
+   "source": "NHKニュース",
+   "time": "2026-12-17T14:23:53.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "ＳＢＩ傘下に不正アクセス、システム利用の地銀で顧客氏名や口座番号など漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSMnVPS3V5S3Q5amN3MTZ3TmhySFJRLXEtN3ROMUdIRjJsOWY2c3NYOXFQbTAxcHdGUUtNWUVMU1dlcXVnR3pjZFZfMGVqZTlNbzJwTk1NV0U2VjQ4anlHRzRlY0o?oc=5",
+   "source": "読売新聞",
+   "time": "2026-12-17T14:02:00.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56b0R5MmRkdWtNdnU5azIyVkZyQ00xWlB5QmpwMnBxeTJSd1A2SG9BTjA2OUFGa0RtbnVDTjhLVnNSNGFoSHNvVGJTWkt5MFpuSlE?oc=5",
+   "source": "GIGAZINE",
+   "time": "2026-12-17T14:00:00.000Z"
+  },
   {
    "cat": "経済",
    "title": "ECBが0.25%利上げ決定 今年3回目",
@@ -10,80 +59,52 @@
   },
   {
    "cat": "経済",
-   "title": "視察写真改ざん 福岡県議会事務局",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DcHFFVE5qYnYwUU5kdmNOU1dfSm5oYk1QTDV2b2dsbXl3eGt6b2F4RTNvaTBydzNZcVBmM3FUNnVSdVJlRFg0eXd1M2M5dHpI?oc=5",
+   "title": "ＥＣＢが０・２５％の利上げ決定、今年３度目…２７年インフレ率を３・１％に上方修正",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjQlRHVF9UZW1TUlkwak9HVFJrZ2VWNjJMemstRXlDVVNEUmFVS0YtVnNENmdvREg4bUl3Z0RVOFlaNmRFbTBUQXdqdHdsME8ta3RtYXNIdTlIS05yemFtRGxybDk?oc=5",
+   "source": "読売新聞",
+   "time": "2026-12-17T13:38:00.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "【速報】米・11月住宅建設許可件数速報は119.1万戸｜FX・為替ニュース",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MUlhJX0Y2SE9qSXgxZHdmQkdKTVhHaFpSbXNPY0d1SmRLajNyTXduZ0VxclJRdEVDMVNtZnQ1emJKdms1SXhDazVZNG80dnliQ1E?oc=5",
+   "source": "ザイFX！",
+   "time": "2026-12-17T13:33:00.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "台湾高速鉄道の新型車両、日立・東芝が追加受注…東海道新幹線ベースの「Ｎ７００ＳＴ」",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwSG5yVlZlWkROa1pCYXVQNklZSGYta1hOcjZpNVlzbmVqWk9OQ2hNRkx2X2t2TG9QWFMzT2tHcXN4a2dMUVh1bnhXRWdJVFQwMVotME94RGNhdnIyaHZlYllMZ3g?oc=5",
+   "source": "読売新聞",
+   "time": "2026-12-17T13:03:00.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "ＭＵＦＧ「ＢｉｚＭＯ」来月２６日始動…業界最安水準の振込手数料、預金獲得競争に対応（読売新聞オンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yN3QxaWhsVEcyVl9PV3NIaThxdlVORlpmX0VXbUNwTjhHcFNlNU9fbDlCcXlTUGRZVEhnRDk2c2NyN0ZHX1ctTlNES3hhQU9yeUdVd0V5SjhIbXR1cFhNeFM5eTlvdmZUektRYWtOak5XLThKbk0xc3lBX0VOX1U?oc=5",
    "source": "Yahoo!ニュース",
-   "time": "2026-12-17T12:44:13.000Z"
+   "time": "2026-12-17T12:39:33.000Z"
   },
   {
-   "cat": "経済",
-   "title": "歌詞も大木もなくなり…日立「この木なんの木」のＣＭソング刷新、あすから放映",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JZFJKZXpNR05vWnduUy1haFJTaUx5azhIN3RyNXJLRW9GZC1GblR3ZWl1YlA3SmhGcDhFSnhVdGdwbDdpTzZfSFU2LVJ1UFR5clc0M0djNW1pRU53eFQ4ZXNnaXY?oc=5",
-   "source": "読売新聞",
-   "time": "2026-12-17T12:07:00.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "【速報】喫茶店で取引中の金の延べ棒4000万円相当が盗まれる 「相手が金を持ち逃げした」と通報 東京・上野",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyT3A3Q1dxVHAtbTFoeE1GOWRZUmFtWEZaR1hFbC15UkVfZUtIUjkyNno0Z1h3OVVkY0ZfU0VaRGNyQ0V5ZTQ0OWlfN0JIaF9NdkY0djlxZDRlNFhpbGRuNzVnWGMtOXYyN0dRTUZaRVJ2cnRyNWJrVnNQWG4?oc=5",
-   "source": "日テレNEWS NNN",
-   "time": "2026-12-17T11:29:01.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "エヌビディアの半導体チップ１００点、台湾の工場で盗まれ中国などへ売却か…警察当局が工場摘発",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RQk5kZDh2ZTF2aGJFNnAyQTBxOWV0YUVmdlVZazlhMjRXRU9BZ3p5RzhiTm56XzY1ZjItZ3FBb01tQXhDaTVIQVYzWHFOVHc2T1ZDbXlnVlpvajVVUXRHMlZn?oc=5",
-   "source": "読売新聞",
-   "time": "2026-12-17T11:19:00.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "プルデンシャル生命 不適切な金銭受領が62億円に",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93UFVSOWR5RmxCZE9NRWNYS0RsNlBqUklxVExqX2x4dmFLYzFwN0ppNm1wbU56R2JJVm5Pcl9jNm1GcG9QZzFwWDdpM2hsai1wOE5YQ1RrLVlZbjl0QlhJ?oc=5",
-   "source": "NHKニュース",
-   "time": "2026-12-17T11:09:00.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "ドコモ通信障害、機器の欠陥に作業判断ミス重なったことが原因…３回で延べ５００万人に影響",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45WUYxS1ZBZllCaWpJSXVucWVoOFhwUlhoXzhvZUxOOWtLQ3p5cDc5aUl3Rmtyb0RuX0RSdVg3eVlSc2dJYTd4V2ktTmUzR0NKejFZODFQMmtRRkZ4dVdzRUh5Qno?oc=5",
-   "source": "読売新聞",
-   "time": "2026-12-17T10:43:00.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "第2164回ロト6の当選番号速報 12月17日の抽選結果、キャリーオーバー額",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1WnBtT1NaaDN0QU91V3ZPM0I2MHMtVUJRYkIwRVhoc0xJWG8yaHFYRmczcFFtOE9WZG5pUUItWDBwUk1FR0xFUXdQWFFnUVU0bzYxdnFxT3h1bjhzdlE?oc=5",
-   "source": "福井新聞社",
-   "time": "2026-12-17T09:58:00.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "自動車税 EVやハイブリッド車など対象に新たな課税方式導入へ",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VaXRuOXduN2xkUWt5b1Flb1JWVUpXd29QMEptMkplS1VLLWkwN2VWMXlRbE5ScW9QMEx5cHNVYzBjaE53a2hmQ2FmTnZzZ1VSU3R1S3hwZnljeG1aTFk4?oc=5",
-   "source": "NHKニュース",
-   "time": "2026-12-17T09:12:46.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "盗難トレーラーから2億ドル超のエヌビディア半導体発見 | NHKニュース | アメリカ、事件・事故、半導体",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qX1NQUzNmVldDamhuMTVCSk9wWlRLMVV3MGNLenBXdURQNjlHSmtBMVhsVnpqb0xtQTkxREx4aW9jQjRIUDZlazdqTHZVZHpRVFI3czJ4WUFJak5oN0g0?oc=5",
-   "source": "NHKニュース",
-   "time": "2026-12-17T09:02:00.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "「給付付き税額控除」国の負担3分の2で合意 財源めぐる協議の場で地方側と合意",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKaExGTzFvcW5jcFBvNEd6VC1fNGJsVm1BazEzZmliU0JBZzJ6YmhWa1l2YlgtdXZEMGwxTjhObjFleS1NMjg2RHdRcGZDOWlj?oc=5",
+   "cat": "主なニュース",
+   "title": "29階建てタワーマンションでゴンドラ落下 外壁工事中の作業員3人死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WWEhrV0dtZC1MVFQ4OTVtUTNCbXRxVXNNVldCcTJxdlV0T3d3N0lPZnRUeElXWHpXUXhXRHFvdkpZM2N5QzdWVkI0d3BvZkpEQVQtTlVPOWVrSkRtMWJ6QklMQ014RC1UazB3XzFvcGlJbGF1c0RqeS1oREVJa1E?oc=5",
    "source": "Yahoo!ニュース",
-   "time": "2026-12-17T08:45:13.000Z"
+   "time": "2026-12-17T14:55:40.000Z"
   },
   {
-   "cat": "経済",
-   "title": "透明なカヤックの真下に巨大ザメが...何度も接近する姿を捉えた恐怖の映像",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Xb3h5ZkhJWXQxNjg5bG5KdE5fMU1fV3NqMTFLMlQyUl9TZHN4b0xDVDNuZW1zbjZVYjF3dERCcU9Zd0JEMXlzeXNIaXpvaXpiY19GdWNZYlRtSTRtaUJv?oc=5",
-   "source": "ニューズウィーク日本版",
-   "time": "2026-12-17T08:39:52.000Z"
+   "cat": "主なニュース",
+   "title": "車3台絡む事故 20代女性が重体",
+   "link": "https://news.yahoo.co.jp/pickup/6606624?source=rss",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-17T14:42:38.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "非公選制の貴族院廃止 英首相計画",
+   "link": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-17T13:49:15.000Z"
   },
   {
    "cat": "主なニュース",
@@ -94,17 +115,17 @@
   },
   {
    "cat": "主なニュース",
-   "title": "知床事故で無罪主張 被害者側怒り",
-   "link": "https://news.yahoo.co.jp/pickup/6606619?source=rss",
+   "title": "金城学院大学が名古屋学院大学との統合見送り～大学の統合撤回は今年3件目に、背景は #エキスパートトピ",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOXBXcUtJUGtlTFI4NXB0WlhwdEtULTg3RjZXeVBuR3NXQkJUMmtXMzdjdjFsX05XUzVyenlXaGlmci1mRjlhMWhvM21xX29lcV91NTB1RnFNeDdGel82ekxMQmwweHYtWkRubkZUZDZLLW5fSHM4LTBYMUFaN3BBdGZiNkRYbm9n?oc=5",
    "source": "Yahoo!ニュース",
-   "time": "2026-12-17T13:41:14.000Z"
+   "time": "2026-12-17T13:33:25.000Z"
   },
   {
    "cat": "主なニュース",
-   "title": "硫黄島の新たな陸地 一部なくなる",
-   "link": "https://news.yahoo.co.jp/pickup/6606615?source=rss",
+   "title": "1月にかけても暖冬傾向変わらず",
+   "link": "https://news.yahoo.co.jp/pickup/6606616?source=rss",
    "source": "Yahoo!ニュース",
-   "time": "2026-12-17T13:19:59.000Z"
+   "time": "2026-12-17T13:21:05.000Z"
   },
   {
    "cat": "主なニュース",
@@ -119,13 +140,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05ZWFnZGVEVkRqRXlnV29fSFhHYmhfZGdKU2JGbXF0TEhlZXJmN2drZG1YUS1OZVM2bkRJY1RKc0FPMURjSUVkQVNLbXQwX29W?oc=5",
    "source": "Yahoo!ニュース",
    "time": "2026-12-17T12:44:13.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "【更新】広島大学、新学長候補に初の女性選ぶ 愛称は「Junko先生」",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZS09DamFrNW1wYXphSjVRMGhUWkUxdzhkenFnUWlpX3ZlYWZrcUNndWFPVVN4VGFpOXk2NjBHaTlEeVF3M3BqX29KVlAzUXNMTjBzbkljN0ZhQQ?oc=5",
-   "source": "中国新聞デジタル",
-   "time": "2026-12-17T12:22:42.000Z"
   },
   {
    "cat": "主なニュース",
@@ -150,45 +164,17 @@
   },
   {
    "cat": "主なニュース",
-   "title": "【はしか患者が新潟県内を訪問】スーパーや飲食店などを利用、県が施設名と時間帯を公表",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9UeVVLRzZ3dHRzSEUxSkJ4Z0wyeFFRODRmQ3ZlOXJyZnhmUFU3M1JYN1l2OXFWajVWTjdnV2tvOTlNZ0I2?oc=5",
-   "source": "にいがた経済新聞",
-   "time": "2026-12-17T11:12:22.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "「小泉さん自身は辞めるべきでない」自民・鈴木宗男氏、陸自3尉死亡事件「嘘の報告」批判",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEVOX2tyU2F2S3N1TFJlc0docTBUR2pkTmQ5SUhBSlhUMHY0cllmSm1kTmlIUDhpcFplUlZyYkpPazFlQjUxWHo1eWZ0c3hMOUxTeWZ4M3VGaWxFMkV0VjZHbk5QVG1TcHNsbHFwUnF2cXNvUGZXSFZPRTM3RHlUakVEdnZhY19TUHV1bQ?oc=5",
-   "source": "産経ニュース",
-   "time": "2026-12-17T10:47:47.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "成長エンジン始動、上昇トレンドへ走り出す「交通空白解消」関連株 ＜株探トップ特集＞",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YQWt1UU1EdEJPZ0pHUUNVeDk1ZmJpOTZJNVdPdDNZenFZem9mdUt4dm1QN0tTeF80NzV5ZmhDRm9fdUlYcTBpWmtkdVduZFF1aVNoV0s2WmlXNGpMdm03cw?oc=5",
-   "source": "株探",
-   "time": "2026-12-17T10:30:00.000Z"
+   "title": "[写真](4ページ目)《宮城2遺体事件》「首の両脇にキスマークをつけて出社」イジメられても言い返さなかった雄鹿真容疑者（33）が豹変した“年上女性との交際”",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VLU9YQWRGcW94NzVHRjJobmtnNTc1ZTZ2ekRLMlhVbXN0dVgxR3ppeUVpYUhqMEpjaDdERk1NWUJVN3NWN3BoLVA5X2ZfakpKOV9oZWczMA?oc=5",
+   "source": "文春オンライン",
+   "time": "2026-12-17T10:59:43.000Z"
   },
   {
    "cat": "国際",
-   "title": "非公選制の貴族院廃止 英首相計画",
-   "link": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
-   "source": "Yahoo!ニュース",
-   "time": "2026-12-17T13:49:15.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "比副大統領に弾劾有罪、公職永久追放 次期大統領への道絶たれる（ロイター）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iS204UGtQVjNyMVVPbU9WOEhGTjhUdVFzMldkMlZzLWNwTEdLLXNOOVE2aWpEcXhxQTJxS3g3aEp6aEk3NUdRRkVtMkVnNnhXLWRTVjBOeDNTcTVTZWl1LUVPQ2RpdVlCdzc5RldYU05nOVo0SG5hdV9xVVVtNzg?oc=5",
-   "source": "Yahoo!ニュース",
-   "time": "2026-12-17T11:43:54.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "ハマス襲撃の生存者 7億円当せん",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QeW1rSHlNaGlOVy1JUmF3VkhaNmpGRnFMTDkxRHU4ZW13Y2NJdnFhbDlvdWExMzQ0dEt1VEtOQlJYVngtc04zdUhjb1h1XzhO?oc=5",
-   "source": "Yahoo!ニュース",
-   "time": "2026-12-17T11:38:52.000Z"
+   "title": "フィリピン弾劾裁判、前大統領の長女サラ副大統領罷免…２８年大統領選挙への出馬資格も失う",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wb2k5bWVLVF9BZ0toZUl0MklXTEE1ZEZsdFZ3SWN6RVJ3eWdjVDd0QmdmMjNPdHh2LU13MzJSbC1xeUV6MDV3cXFBSUtWWTJ6TUxZRzZMQlo5dEV2ZmJVS1RB?oc=5",
+   "source": "読売新聞",
+   "time": "2026-12-17T12:59:00.000Z"
   },
   {
    "cat": "国際",
@@ -213,6 +199,13 @@
   },
   {
    "cat": "国際",
+   "title": "トランプ氏、「エプスティーン資料」追加公開法案に拒否権　成立直前に",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpZXBIbS13eHhVeUZBeE5NY3VkVS1YNklMcFk2Nm0zTU9aay0wNFp1Q1lXUzFyUW1UYXhKZEh6cURFdlZnODREaEZMTGczdmY4VENiS3ZuUlMtUkpRVkJVatIBZkFVX3lxTE9YeW1qQUtja2JneURHV0k3YVI2Tm1TcDk3bUxYMWtLYWFaWm50RmZ5eml6LWkzbzBlTXZZYjc4djFzTzQ2anZaeVlrVTg4amNGWkJHNk1XWmh4VFVkY1BIQml5dU5mZw?oc=5",
+   "source": "BBC",
+   "time": "2026-12-17T09:58:32.000Z"
+  },
+  {
+   "cat": "国際",
    "title": "中国G20外交 人民日報に見る意図",
    "link": "https://news.yahoo.co.jp/pickup/6606592?source=rss",
    "source": "Yahoo!ニュース",
@@ -220,17 +213,10 @@
   },
   {
    "cat": "国際",
-   "title": "言語も信仰も奪い、文化までも消し去る…中国の新疆ウイグル自治区で今も続く「人道に対する罪」（ニューズウィーク日本版）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03NHN2dEQzSGotdkRYblExckJqQUZDTTBDeEJ1SHZSZVkta2lybHVnTE42ZThJTEczRkt3al9JODRxdGI0Z2pZSW5YOHpZcG01WWZja2pyODJWUG1HbzNkLVFRa3pEUkdYcDVzTElCazVlZDl3RGozaDB3Z1dSU1k?oc=5",
+   "title": "ハマス襲撃の生存者 7億円当せん",
+   "link": "https://news.yahoo.co.jp/pickup/6606585?source=rss",
    "source": "Yahoo!ニュース",
-   "time": "2026-12-17T08:50:13.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "エプスタイン文書追加開示、トランプ氏が法案に拒否権 議会差し戻し",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDQ0trYllmd3lkZVEtM082cHJwZ3V1NEt4RUs2Nk01R291cmo4cDBlNUhsaHc1LUxRdXZ2Uk1OV0dIb3VrYjVfdWQyeVhtYjgxendQUmNnVkpUSnRQd0FxODBYQ2FSQnJwZFN1Yw?oc=5",
-   "source": "日本経済新聞",
-   "time": "2026-12-17T08:14:54.000Z"
+   "time": "2026-12-17T08:30:13.000Z"
   },
   {
    "cat": "国際",
@@ -241,17 +227,31 @@
   },
   {
    "cat": "国際",
-   "title": "路上に捨てられた3か月の子猫…治療を続けながらボールのそばで遊び始めた姿に「この先の人生がたくさん待っている」",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwVlRYTzZXeXN2MjJTZlhHdXRnNDB6amVYa1pfSWN5YWllZkNwOWlneFk4UW9kbzI3eHEwcThXeXVwOFc2eTh2RUFIaDI?oc=5",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "time": "2026-12-17T06:18:00.000Z"
-  },
-  {
-   "cat": "国際",
    "title": "重要鉱物の脱中国依存を目指すトランプ氏、遠く離れた砂漠で計画に打撃（CNN.co.jp）",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5icWdQUnYweEkwRkE4SDZxRVg2aVhzdjZKbWZad0ExQzVnUWdpNUNOczRYZjF5SGk0R3VOcU1qdzBrUGx2ZWxRZFFtUnZ0U3M2MUtxZnZ0LTNlSVdkaHBvREdfS28wVkpLdkRlQ3Vjb3lGUElWZWFXX3RLZ0RhR3c?oc=5",
    "source": "Yahoo!ニュース",
    "time": "2026-12-17T06:17:00.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "毎分4500発のプレゼントをお届け!? 英空母の“守護神”がサンタ仕様になった画像を公開（1/2 ページ）",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9nNTRLa0d1aW00LTFic1hpN2VzaENkVTE0ek51MGpvT0RBZS1EMW1rTEtPSWxsSW45ZEkzejdZLUVPTXlZc1BPa1l3?oc=5",
+   "source": "乗りものニュース",
+   "time": "2026-12-17T06:12:00.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "今年4回目の米中首脳会談 中国側の評価は？王毅外相「日本について新たな共通認識」（TBS NEWS DIG Powered by JNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2OXlPMkdJRDFFUXdTNFZCdkNRa2dBOXpmekIxNTRlWVRmQWg0VlNONE1hNnJjOXZXbUIwZ3RZdDY5TXpGRE1zTUs0a2ZRUnRGMHJHMDB4OVEzX1BNOGRybURranQ1dDJOVXhCTWVndW1TYWdtQWQ1SVo1b2Z4Wmc?oc=5",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-17T05:41:34.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "英BBC 受信料全世帯から徴収へ",
+   "link": "https://news.yahoo.co.jp/pickup/6606563?source=rss",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-17T05:36:19.000Z"
   }
  ]
 }
