@@ -1,6 +1,20 @@
 {
- "updatedAt": "2026-12-27T16:54:04.952Z",
+ "updatedAt": "2026-12-27T21:22:11.159Z",
  "items": [
+  {
+   "cat": "経済",
+   "title": "ＮＴＴ島田明社長、現在の暗号技術は「２０３０年にも破られる可能性」…次世代「ＰＱＣ」への早期移行訴え",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VdzdxSUFfZmNFT2FtTjlyd2ZxQnBTVFhsQjQ3NzhJOE9SQmFzbzRpUEV4VGxlM3lJNzA0Nml5SWVpWXFsY3JpRTRfdFNvZl95RkVmVE01UHpxT3BaZ2hWUWd2NWg?oc=5",
+   "source": "読売新聞",
+   "time": "2026-12-27T15:00:00.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tVmthX29jVENOMjVWNDRIQ0hrZ3d4dDFta2RtNEhMS3M2LV9oZ08zdEduTFBka3hTY285MGw0R29yQ1NwckM0LVRhdTEtRzhJMGdfSkhQbmpKZXVIYVRhWnYtSV9Uek02QTk1ZjhHaW5HQQ?oc=5",
+   "source": "ケータイ Watch",
+   "time": "2026-12-27T15:00:00.000Z"
+  },
   {
    "cat": "経済",
    "title": "スクイーズなど 今年の流行その後",
@@ -31,20 +45,6 @@
   },
   {
    "cat": "経済",
-   "title": "SKハイニックスが8層32GBの「HBM4E」量産を前倒しで開始",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkhWY2I4c3VWY082bjFySFdQRzJuQXRoWmZDcGNVRUpoY0p1UUN3a1ZwcVJWblpUZTJ4c1AtUnBNNFppNG9MUEFvYTlpSDNCM3pXZGtxMkJ4cmw5QTFCMG1kdWhwTXpUQnFYb2ZDSjB3VlgwdEpSOFk1TTM0UlBXa0ZB?oc=5",
-   "source": "GIGAZINE",
-   "time": "2026-12-27T12:31:00.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "NHK学園 システムに不正アクセス 生徒の名前など漏えいか | NHKニュース | サイバー攻撃、教育",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZXzVEMFBWeHpVMTdNVkljRzI4N2VqUDJMcWtwRWplRk5TQmZaQktGMHVtSk4wZ0NWaFhVenJxREVTcENqQnBxNExEMWVwcE95UWJVcUtWbmJCMi1ES3NJ?oc=5",
-   "source": "NHKニュース",
-   "time": "2026-12-27T11:59:57.000Z"
-  },
-  {
-   "cat": "経済",
    "title": "【松屋】「黙ってられない」「間違いなかった」SNSでも話題の『100％ビーフハンバーグ』を食べてみた",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JSEhGM0dud2NzV29nenhLczVYNDkwdC1WSzlTaVpLc2E4R3Z5OHQzLVdxSlRwaTgwNWd2b09rZk14allnM3FMNU5US3JRMDQ?oc=5",
    "source": "TRILL",
@@ -59,13 +59,6 @@
   },
   {
    "cat": "経済",
-   "title": "トヨタ「ランクル250」ディーゼル車の販売再開に反響！ 「いつ買えるのか」と待ち続けたユーザーの声を販売店が明かす",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BVGdlRHhDcFFRQkpoVWt5M0VwT3R4b0dKbFo1eEcxc0JmbC1iQ1RVYjh0QWkwaDE0VmpuWEQ1OGI1UUQ5QWc5MDJvOA?oc=5",
-   "source": "くるまのニュース",
-   "time": "2026-12-27T11:30:00.000Z"
-  },
-  {
-   "cat": "経済",
    "title": "今年はネットストア抽選なし！ 【無印良品】同額ギフトカード付き「2027福缶」抽選券配布は12/28から",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wWjJKMWtOMndHWUs4NWQ1U082TUpMRFlOWGlnTk5hY1ZZdjZ3dUtxdXBLRjltanlHVXJrTDlJQUx6dThYbDYwcU9tbTRCMGZlT1U2NllyWTRVQ2t0aUZLclU1aw?oc=5",
    "source": "朝日新聞",
@@ -73,10 +66,10 @@
   },
   {
    "cat": "経済",
-   "title": "「知名度は高くないけどすごく良い街」　千葉県の“住みやすい街”ランキング上位に「こんな穴場を知ってる私って情報通…？」「日常の買い物や食事もしやすい」の声（1/2） | 千葉県 ねとらぼリサーチ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGbTBIX0R2dXpJWjRmRGFBcEZIdXZ0RlF0ZTRjQ19fa0piZVhRUy1qdTBMa2NTQUFOYnMzbkdOSlNPbWlsalBhRC00eDNVOFFDeHdoc1NCZ2Z3aUVWbEdkVmUtONIBaEFVX3lxTE9WQzVSZVo3NzZtQ2hCTUVBallTMTNxUFo5ZTRLVHpqQjY0WENKc1NmZVhyd1puM3hfb0F0VzhfZWhvVmtacktOVHRGRFRqY2lEczd2VWdBOXBTSnhlWkhkdWMxdFlsZG5x?oc=5",
-   "source": "ねとらぼ",
-   "time": "2026-12-27T11:10:00.000Z"
+   "title": "ウクライナ戦争が終わると困る人がいる…プーチンが手放さざるを得ない｢巨大な石油利権｣を狙う人物の正体",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTFA3a3FTcEQzR1BsMXVRa2tVQ2lmeWhxMTdGa1VCWHN1MFZJdkRwTVdwSjBOVmw2dHVuVjNndTZyMHZwLXhFQUZMTEpGMWFGMzZZd3dwREUxWTQ5ZGpOdS05WTdjX0dQMm9OUkdUa3pJUF9FcEFNTUpWdllsSU0?oc=5",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T10:15:37.000Z"
   },
   {
    "cat": "経済",
@@ -84,6 +77,55 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iejBtZkxldnV2RVhWTEpHLXFvZHlrYWJkUy1zV0NWRFhPR1cydTFYTU1WUWdHVHgyNFdfVGtWZ00xNHA1YkRERG1YTE1ZM3dhSkNrcTJDcWw1MnZHQ1ctRXBn?oc=5",
    "source": "秋田魁新報電子版",
    "time": "2026-12-27T09:48:00.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "約8年ぶりの新作「INFOBAR ZERO」開封レポート　「使い道は後から考えればいい」と割り切って衝動買い（1/2 ページ） - ITmedia Mobile",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VRVoyczZiTlF6b2pBUzRxcXZSajR3MFVfOUxlaHdYNWlQdEExWmwyMkEyNno0SThsVjZ2ZzlrTlNBN0xnRXQ1UlZvOUpXUWdSUU5fdzF4X1N4ZUcwOGZNNVBsQXk3N1BxSENDUWlBc9IBaEFVX3lxTFA0LTlBMFJpelVOaW02OUt6RE0zTG0tYWREOUx3bW5rR2tEVDc1WkNLUW9nbUhuLWc5VXNTMXZoSmF3bWc3OXFOWXNXbEJkbHZBNmtzTVo2Q3FDR3pQc0R4V0ZtbTZNdE94?oc=5",
+   "source": "ITmedia",
+   "time": "2026-12-27T09:38:00.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "新潟で3歳死亡 説明会は紛糾5時間",
+   "link": "https://news.yahoo.co.jp/pickup/6607855?source=rss",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T21:18:31.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "村上宗隆の弟慶太 社会人チームへ",
+   "link": "https://news.yahoo.co.jp/pickup/6607854?source=rss",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T21:08:35.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "参政党が地方議員に「寄付」要求、大半を公認料で「返還」なのに「税優遇」受けていた…専門家「不適切だ」",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Nc2c0T0pScVlDLTFldjh6Z19LQmtQbXJLeE16Y0JZSzQ4WU5QQkhkdWpvRnNWMjFpRlpwbkxzMTJ4cTRYUlYwdFFIN0dmMUd6SGgtZHUyVzNJaWVvM3FXLURXbk8xQQ?oc=5",
+   "source": "読売新聞",
+   "time": "2026-12-27T20:00:00.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "令和8年12月27日執行 西東京市議会議員選挙 投・開票速報",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JYUtDdDBaR3FUWGtMZkpfMVd1clFTZ1FJOXNXNEdmQ19VWW1mQUo0ZDliMkhfM01XSkNVTGU5Q3RERXh0ZnRXazg4bm5Cc25NY2I5eW1uT2g4OVplNklKd0tXU1pYbUNBVXdpZUFuT00tSnZWVi11a0Zud3Q?oc=5",
+   "source": "西東京市",
+   "time": "2026-12-27T18:32:10.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "【2026年】今年の主な出来事を振り返る（開店･閉店･バス･鉄道関連など） - https://kawariyuku-machida.com/",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wZ1A4UnB4S1J2eE56VlRuM19IdkVISlE2MmZLQV9iS2xlV2dObWJqdVBKWTRoVEZqV1dCMktiMzFhdzlKUl9Wem1VRzlJb19RVzNvTmlXbEFwZDVIbEE?oc=5",
+   "source": "Google ニュース",
+   "time": "2026-12-27T17:03:35.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "【地震情報】茨城県で震度3 津波の心配なし",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OZ1BPcnlSZGlwem9NbVViUmVGTllqdWc5VmZUaDZLeUV0NFNUQWlSYm95YXN1Vm1uUmZnOHhyd1pzY09WTXJHbTlYOXJSMEY2SlBRaWZYWGltaE9IQnZn?oc=5",
+   "source": "NHKニュース",
+   "time": "2026-12-27T15:09:00.000Z"
   },
   {
    "cat": "主なニュース",
@@ -95,16 +137,23 @@
   {
    "cat": "主なニュース",
    "title": "新潟で3歳死亡 緊急で保護者会",
-   "link": "https://news.yahoo.co.jp/pickup/6607851?source=rss",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qcVRLYVgtUWI5UUprWkpVZDliWmdCeExJV015NFJIR05wS0dHeGRvN3JwLVFhWXpqeXNuakt5c2p4S1lDeS16b2FnZ05ZNzdL?oc=5",
    "source": "Yahoo!ニュース",
    "time": "2026-12-27T14:24:32.000Z"
   },
   {
    "cat": "主なニュース",
-   "title": "【開票速報】宮崎県知事選挙 東国原氏「当選」",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10d2x6N1NFX2ZDQ0xsQXgyZU1DU3VqcEpoOWZJMk41emtVa1FaUUI3N1ZCdXhJZmN1Z3dDTWZYbzRiVDRuajI0MWFfME1Rdw?oc=5",
+   "title": "【速報】宮崎県知事選の開票作業終了 東国原氏が30万票超える",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RTXlfU01yQTRVSnl5OEF2UzYxdXVZakVRMnVxTGJOSHhpSEE0d1JLRjAtdVQzR0dHcGxwbndta3gzQlNPbnNoZUZnYW9LUQ?oc=5",
    "source": "FNNプライムオンライン",
-   "time": "2026-12-27T13:59:00.000Z"
+   "time": "2026-12-27T14:15:00.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "暴風雪、新千歳に想定以上の滞留者 HAP、JRに非常時の体制強化求める",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dXhTT3NhaDl0YU9aQkhJU1dsZXJWaktoakJ3dFp6T2h4a3lwcWlCajFUQ2JabXpHVnktOUVPYUUzcEdoeFY0d2ItUUZEWkg1U3QyQTZsRFRrdw?oc=5",
+   "source": "北海道新聞デジタル",
+   "time": "2026-12-27T13:58:55.000Z"
   },
   {
    "cat": "主なニュース",
@@ -121,67 +170,18 @@
    "time": "2026-12-27T13:20:31.000Z"
   },
   {
-   "cat": "主なニュース",
-   "title": "大法院長弾劾で中高生らデモ 韓国",
-   "link": "https://news.yahoo.co.jp/pickup/6607839?source=rss",
-   "source": "Yahoo!ニュース",
-   "time": "2026-12-27T12:49:19.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "江田島市長に長坂氏 安西氏との一騎打ち制す 広島県23市町で初の女性首長【担当記者の解説あり】",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YdEZaTUxRZXZpN0RaVFpEMC00QVV4Q3c2MDIyVklhOGJpMnpkU2F0WlI4all2eXVWUkMxUlhCcGliWTB0VHhUdlozeURLRnRYazY1ZFg5a3lwUQ?oc=5",
-   "source": "中国新聞デジタル",
-   "time": "2026-12-27T12:45:00.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "北海道岩内町の新聞販売店火災、現場から４人の遺体…住人５人と連絡取れず",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wdXNLa0NGRnBEYVVnQmpkaEtCbllaU0JYeVhXOHhlZTQ4b1R1ZjBuNXdWeFBjZHNINm1ITlpLc3RUYUduV1lrQ0VmdVlPS0c0dW9JOEY2Vm1kX3RGLUM4UDF3ZWZjOFYzbEpnU2xaOTEyUQ?oc=5",
-   "source": "読売新聞",
-   "time": "2026-12-27T12:22:00.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "八戸市白銀町で住宅火災 1人の遺体発見｜速報｜Web東奥",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EUG9DQlpNYnRDNFU4MHJFbDItd1NnSGthWUtHbU15WDJpZkY2VWUyM0ZvbmZnRk9QbTNVVldTMmlmcThaOGZUbUlKMDIyN3o3N0p5amw4SEw?oc=5",
-   "source": "東奥日報社",
-   "time": "2026-12-27T12:11:00.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "北海道6棟火災 住民「ショック」",
-   "link": "https://news.yahoo.co.jp/pickup/6607831?source=rss",
-   "source": "Yahoo!ニュース",
-   "time": "2026-12-27T11:55:43.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "与党勢力7人当選 過半数／板柳出直し町議選｜速報｜Web東奥",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XU0VEYjZsaW1jUVI1N0tBWEk2SWRoc2UyM2MzRFp0d2wwSU9FX2RkMEUwWEFvOXE4WFJvbWYwMzhmMWRaY282dXFDUEZUWHhsVzI0TTM4N3Q?oc=5",
-   "source": "東奥日報社",
-   "time": "2026-12-27T11:08:00.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "松山道西予宇和ー宇和島北ＩＣ、積雪のため一時通行止め",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qSTZjTE4wbjJmRklCN1NiWjU3X252UHk4MGhvU05jQUl2ZkxEdE5xbjZ0cTBKTEpUdHlVTGpnazFfcFkzbFB0UTZ0MVRjZVdWTzN1enY0Yl94UnEtVzJHaQ?oc=5",
-   "source": "愛媛新聞",
-   "time": "2026-12-27T10:24:13.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "アポロ8号の地球写真に中国核実験の閃光 AIが特定 (2026年12月27日掲載)",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DMmg2ZldRQ29YNVVVR2p1MHJ1QUFOa1gteWdtdk1Za2JfVkt3a29oV0pQWEx6NFJ5SE9aUDloc0VFY2Vva01xM0ppbEZpNW94NHcxZ0FEbnZnX1VzSGc?oc=5",
-   "source": "ライブドアニュース",
-   "time": "2026-12-27T13:10:00.000Z"
-  },
-  {
    "cat": "国際",
    "title": "イスラエル軍、「ヒズボラ」軍事部門トップを殺害…アイゼンコット政権は外交重視しつつ相手によって強硬策",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oRG9JOWkwLTFjVEtNTkFOV29LUUV4T3pfZm5pNVgwUXVYQmU4NlRHWWZ5SnFCOTZZWk9fRzlVV19wQlZLdjlEOUhCamwyRnJhR3BCUjJCd2JzM200OURwWVVB?oc=5",
    "source": "読売新聞",
    "time": "2026-12-27T13:00:00.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "大法院長弾劾で中高生らデモ 韓国",
+   "link": "https://news.yahoo.co.jp/pickup/6607839?source=rss",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T12:49:19.000Z"
   },
   {
    "cat": "国際",
@@ -192,17 +192,17 @@
   },
   {
    "cat": "国際",
-   "title": "イスラエルでネタニヤフ前首相支持者のデモが暴徒化、約100人逮捕 警察官少なくとも31人負傷",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wRi1DWVlhZ1BEWi1TVks3bktGcklUczNhbmpxb0NVUmlhRF9pMUsyeXdHc3BVOHdtS0FySUxXbkpRd3hDMVJKM2pnVXpUMlR1?oc=5",
+   "title": "反政権デモ100人拘束 ネタニヤフ氏が抗議呼び掛け イスラエル（時事通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jUlpSVnZ3dTRSV3dkYjRySXVYZVpPSjNwNjNsQUF1bEpnU2RZTC1VcS1DekQ2Vy0xM0NtZnY0WnFkck5iOXh6X0p2WkVKaHc0ZGJZbjZLZlZxZ2lqUTlkVm5pQlRYWGxPSHlDT3hoOFpOanZMWkFld1FoWnlQRG8?oc=5",
    "source": "Yahoo!ニュース",
-   "time": "2026-12-27T11:37:32.000Z"
+   "time": "2026-12-27T11:24:32.000Z"
   },
   {
    "cat": "国際",
-   "title": "人気低下で必死？バンス氏が“トランプダンス”披露＆「ありえない！」ヤジに“ブチ切れシーン”も…混迷する「ポスト・トランプ」レースに国際政治学者「別の人物が浮上する可能性も」（ABEMA TIMES）",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMFVDRVN2dXB3VnVURjlBLTdjVFZqZEhLWVhBaXQzd1dHS3BUNUEtNmVHSGNCelVidjZnMm5wcW10MWg0cXRvUzJ2Q1FoTmFRSGZXU2hKczhFdUdLUWtfSjVYc2l6VktVczNrb21rdWliNmxnSnNjdDVFVGdfcWMwRDZR?oc=5",
-   "source": "ｄメニューニュース",
-   "time": "2026-12-27T11:10:44.000Z"
+   "title": "フランスの次世代戦闘機計画AC2F、2031年の実証機初飛行を目指す",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclZueVIwVlFJZU1fZ0tIbjFDMF8weVVuRUNyRTRfU2VwM2JpX1E0RHdENi1RVENlNHZHdUZLUnk0Sk1VNlo5TUNKdE9aazh5ZjJUc3FtbWpUNnVBZzEyU0FKUVRjNDRzdjNiSE1PZ1JVNmpTQzdvUWN3VXBoSTNRZEdDMTFpMmlZS0t3MjJPRVR3OEhKR0xLamh0TkdaZUFraFhlMHNxSGpGTlM2cFdrc2JWalpNSThUaWlLbHpPVktCVHFPZW1RQjFpclFZdWw2RDNMR19KMmxRY3QtdDZZX05xUHA?oc=5",
+   "source": "航空万能論GF",
+   "time": "2026-12-27T11:16:12.000Z"
   },
   {
    "cat": "国際",
@@ -234,9 +234,9 @@
   },
   {
    "cat": "国際",
-   "title": "住宅のために空軍基地が消える！ 東京23区より少し広い国が選んだ切実な「戦闘機選び」とは（1/2 ページ）",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5EMjJQN2NUN0dqNDlQNnRoVlBjRm94U21idFVLNU9hZ1FTZEp6eGhYYkQ2dFk5YVU3dHVRLXFRSnh1OFJpck00ZjFn?oc=5",
-   "source": "乗りものニュース",
+   "title": "住宅のために空軍基地が消える！ 東京23区より少し広い国が選んだ切実な「戦闘機選び」とは",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXpQOVRUT2EydDlLa3RrOTF4Z1VMQzYyaFdDUmZQQlpvRFZHZ0hEUHkzWVVibFp0OXRoZlZZNEtPcnpNZmMyaHoxX3JWSnFNZXlBWlpwZGNFaklMTmJkTm9xSkVveGJGNThKVWFjbHpFZHJScHZKa3lGLXNzOFp6MEVJSFQ2U3VF?oc=5",
+   "source": "carview!",
    "time": "2026-12-27T09:12:00.000Z"
   },
   {
