@@ -1,173 +1,236 @@
 {
- "updatedAt": "2026-12-27T21:22:11.159Z",
+ "updatedAt": "2026-12-28T01:35:48.264Z",
  "items": [
   {
    "cat": "経済",
-   "title": "ＮＴＴ島田明社長、現在の暗号技術は「２０３０年にも破られる可能性」…次世代「ＰＱＣ」への早期移行訴え",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VdzdxSUFfZmNFT2FtTjlyd2ZxQnBTVFhsQjQ3NzhJOE9SQmFzbzRpUEV4VGxlM3lJNzA0Nml5SWVpWXFsY3JpRTRfdFNvZl95RkVmVE01UHpxT3BaZ2hWUWd2NWg?oc=5",
+   "title": "2027年の「10大予測」を予測する 暴走AI、止める理性を",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tR0hxN2dqQi0ybGVMXzU1Q0V2RmRGVUlhdndCYU1BMnhVTzh3M05Lc1NvTG1tMWJiUXE0VWI1WnZwb1RkU1oxenFUS2N0dDZ5SWhUbnJtbXJfTXJ5Q3pCSHpPcHB2czBoWFZtLQ?oc=5",
+   "source": "日本経済新聞",
+   "time": "2026-12-28T01:00:00.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "日経平均は143円安でスタート、キオクシアHDやソフトバンクGなどが下落／寄り付き概況(フィスコ)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZEtGa1VSTktuNDY3VC1zWnJFOENhbkhPT2hxS3dJQjUyeDNnTlBvaGlqY3hUUC0wa2Z4Q2tXektkUUhIR3FqVTBKRjh2TVhmWVZOUFV4VDM0b0YzQ2R3NjNTTEpYT1Bmc2tDd0pZdmFrWXBpalNOMVphUnNQVmQtTG9wYVBSb00?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "time": "2026-12-28T00:27:59.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "金融引き締めには「相当な距離」と日銀委員（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12N2JoTlNWTHBjQUZqY04tcjNNWHpXWE54cElXd3ZsZHBIenh3WEs3R2ZWR2pyTzBPbFRDVklucC01Sk1lRVNQeWp5dHZIX2NOdjJfQXlLakFESmRlZl93VkZGYmJtRjdVYTMtb1hiMzJjVGdfRFZ3bXhzbVZDdEE?oc=5",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-28T00:14:42.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "先端半導体輸出規制法案「署名しない」とトランプ氏、成立は容認 米中関係悪化警告 | ロイター",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hMXhwU0JQS3BMSzVuNVpwYmlFRmVXbTh1bE9ZTzhPSzd1Y05mTXNtRXhieDNXWlVFNkl4MnJFWDRnc3pndlhncnFrNmdZTnFQbzlDQTlNSDJpb19DQUhZTGxUZXZIdnFXeXVLZnBIWjJITklhYnlNejFham9BaWM?oc=5",
+   "source": "Reuters",
+   "time": "2026-12-28T00:14:04.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "民泊なぜ「公害」に 研究員が解説",
+   "link": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T23:48:13.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "仏パリの老舗百貨店BHVが閉店 170年の歴史に幕",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0T3NxOThndWJxM0tmTmdRUjJNc3BlZXdZZ0JCRUx6ZHpLaldPam1RUmhMUGdYVXFiY2VEWGRjYk90VjlaeHJQTHgwZm5ZcjZf?oc=5",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T23:26:35.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "株価指数先物【寄り前】 スキャルピング中心ながら6万円接近では押し目拾いのロング対応に",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qOUhnd2phS0N6Sm5VZ2lPYTVRT1BYT0c1RDZ6bXBWSzVwZjNpc09CUDlrd1psaUltMDdMZ1hmVHhXZDVIT0dDY0c1TDlEX3lSZ0FpZDNZTmtWZ2xsRFZzcg?oc=5",
+   "source": "株探",
+   "time": "2026-12-27T23:05:31.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "２８日の東京株式市場見通し＝日経平均反発へ、半導体には警戒残る(ウエルスアドバイザー)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWHVwZ1lqanZ0UERxSFZBUlJ3azlkZEl4ZGo2SnhqUzlObGxyZ2RYVmE1WFBkb0R6RFRSdDEwSnpWNDBCRmFzMHdMVW9WVktGMjdKR3NxU0wxOHNZcVZ6X0FlTTFnWm9vVXFXejRLeFRRZVVpMkNGTXg2TGZreC1NanNKSFRYd0k?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "time": "2026-12-27T22:47:12.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "米利上げ、21年ぶりに1月実施か 株市場に「オーバーキル」懸念",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00QmlGczhDMGJRMHdURDhLSmlCSEtiR2VYdl9mUjNyRmhRLUlsZ0NTczg0MGFZaWEzSW1XZVVXNEd0Y3cwLUZiNW45cXA1MmhvSW80NnlyRXlvVXNENGphRkM0MUR3TnhxOGtDYQ?oc=5",
+   "source": "日本経済新聞",
+   "time": "2026-12-27T22:37:51.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "今日の株価材料（新聞など、26〜28日）Jフロント、3〜11月期純利益3%増",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkSGN6WUxuc29IRlpuSWN2SHRpZEYtYjlmX3BLbFZCT0NYVTQtbVJpZXV0ZkdPWEJRV1ZkTUZ5bGhFWHFINmk5VU1rVzl6dkZITE9sMjh4a0NQTnZfd3pSMkdfVEhZd1ItNnJHYg?oc=5",
+   "source": "日本経済新聞",
+   "time": "2026-12-27T22:21:13.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "東証の大納会や米ＦＯＭＣ議事要旨に注目（朝の材料チェック）",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBteVU2UkRwN0dLa3llSmJtMXpGNXo5NXhZS2lmZlVMLTVkaG1FOTBPMVVURkhib2dFU05wcnI1VF80VDZ2MnE0eXBENExzS3JZTlQzdWZ3?oc=5",
+   "source": "QUICK Money World",
+   "time": "2026-12-27T22:20:00.000Z"
+  },
+  {
+   "cat": "経済",
+   "title": "2027年、神戸で【閉館＆閉店】する3選…「神戸阪急」の一部、モザイク、旧居留地の“レトロ建築”",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Uc1BjY1czTEFHdThETUhvQk5GbXRGQzBtbjJ5cEY1aFNaX25Za0hyM094ZlJaZXF5blhjOUNTNkVCSlNpS28yTTBwcDBPRHU1OEtuUw?oc=5",
+   "source": "Lmaga.jp",
+   "time": "2026-12-27T21:56:27.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "やまゆり園で４５人を殺傷した、植松聖死刑囚を含む２人の死刑を執行…死刑の執行は８月２１日以来",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UVkw4bUJCTkNfZnBELWswM3dfdEJ3V1kxaTlPZC1QLWs4VEpCZ3I2MnJ3NHE1aEl6Y0JTVDN5MVJLZThtQ3RnTXhydlBaY1FjbVV2UzVZTm1vRUs0YzJwaDRpWHFYdzFPd0NfZWtLdEZpQQ?oc=5",
    "source": "読売新聞",
-   "time": "2026-12-27T15:00:00.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "MetaのAI「Muse」を半月使い込んで月3499円契約へ、先回りアシストの実力とGeminiパイセンとの使い分け",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tVmthX29jVENOMjVWNDRIQ0hrZ3d4dDFta2RtNEhMS3M2LV9oZ08zdEduTFBka3hTY285MGw0R29yQ1NwckM0LVRhdTEtRzhJMGdfSkhQbmpKZXVIYVRhWnYtSV9Uek02QTk1ZjhHaW5HQQ?oc=5",
-   "source": "ケータイ Watch",
-   "time": "2026-12-27T15:00:00.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "スクイーズなど 今年の流行その後",
-   "link": "https://news.yahoo.co.jp/pickup/6607849?source=rss",
-   "source": "Yahoo!ニュース",
-   "time": "2026-12-27T13:55:08.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "三井住友FG 印大手銀の買収検討",
-   "link": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
-   "source": "Yahoo!ニュース",
-   "time": "2026-12-27T13:41:55.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "銭湯の鏡に「彼女募集」広告話題",
-   "link": "https://news.yahoo.co.jp/pickup/6607840?source=rss",
-   "source": "Yahoo!ニュース",
-   "time": "2026-12-27T13:23:01.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "ブドウ食べ尽くされ シカ被害深刻",
-   "link": "https://news.yahoo.co.jp/pickup/6607837?source=rss",
-   "source": "Yahoo!ニュース",
-   "time": "2026-12-27T12:59:51.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "【松屋】「黙ってられない」「間違いなかった」SNSでも話題の『100％ビーフハンバーグ』を食べてみた",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JSEhGM0dud2NzV29nenhLczVYNDkwdC1WSzlTaVpLc2E4R3Z5OHQzLVdxSlRwaTgwNWd2b09rZk14allnM3FMNU5US3JRMDQ?oc=5",
-   "source": "TRILL",
-   "time": "2026-12-27T11:38:28.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "アメリカの“日本風居酒屋”で好きなだけ飲み食いした結果→レシートを見て思わず驚いた『合計金額』に「高ぁ…」",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMcDE2anFOcW1mQS02bmpWQ1l6aUhTYXhOd0ZHYTNIckVKamdQekExejlpV18tYlNXNlNkQjdLcUVEMFVoTjY1TWhLdXVRYXM?oc=5",
-   "source": "TRILL",
-   "time": "2026-12-27T11:35:00.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "今年はネットストア抽選なし！ 【無印良品】同額ギフトカード付き「2027福缶」抽選券配布は12/28から",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wWjJKMWtOMndHWUs4NWQ1U082TUpMRFlOWGlnTk5hY1ZZdjZ3dUtxdXBLRjltanlHVXJrTDlJQUx6dThYbDYwcU9tbTRCMGZlT1U2NllyWTRVQ2t0aUZLclU1aw?oc=5",
-   "source": "朝日新聞",
-   "time": "2026-12-27T11:11:02.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "ウクライナ戦争が終わると困る人がいる…プーチンが手放さざるを得ない｢巨大な石油利権｣を狙う人物の正体",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTFA3a3FTcEQzR1BsMXVRa2tVQ2lmeWhxMTdGa1VCWHN1MFZJdkRwTVdwSjBOVmw2dHVuVjNndTZyMHZwLXhFQUZMTEpGMWFGMzZZd3dwREUxWTQ5ZGpOdS05WTdjX0dQMm9OUkdUa3pJUF9FcEFNTUpWdllsSU0?oc=5",
-   "source": "Yahoo!ニュース",
-   "time": "2026-12-27T10:15:37.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "軽乗用車が電柱に衝突、助手席の２０歳女性が意識不明の重体 能代市の県道",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iejBtZkxldnV2RVhWTEpHLXFvZHlrYWJkUy1zV0NWRFhPR1cydTFYTU1WUWdHVHgyNFdfVGtWZ00xNHA1YkRERG1YTE1ZM3dhSkNrcTJDcWw1MnZHQ1ctRXBn?oc=5",
-   "source": "秋田魁新報電子版",
-   "time": "2026-12-27T09:48:00.000Z"
-  },
-  {
-   "cat": "経済",
-   "title": "約8年ぶりの新作「INFOBAR ZERO」開封レポート　「使い道は後から考えればいい」と割り切って衝動買い（1/2 ページ） - ITmedia Mobile",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VRVoyczZiTlF6b2pBUzRxcXZSajR3MFVfOUxlaHdYNWlQdEExWmwyMkEyNno0SThsVjZ2ZzlrTlNBN0xnRXQ1UlZvOUpXUWdSUU5fdzF4X1N4ZUcwOGZNNVBsQXk3N1BxSENDUWlBc9IBaEFVX3lxTFA0LTlBMFJpelVOaW02OUt6RE0zTG0tYWREOUx3bW5rR2tEVDc1WkNLUW9nbUhuLWc5VXNTMXZoSmF3bWc3OXFOWXNXbEJkbHZBNmtzTVo2Q3FDR3pQc0R4V0ZtbTZNdE94?oc=5",
-   "source": "ITmedia",
-   "time": "2026-12-27T09:38:00.000Z"
+   "time": "2026-12-28T00:59:00.000Z"
   },
   {
    "cat": "主なニュース",
-   "title": "新潟で3歳死亡 説明会は紛糾5時間",
-   "link": "https://news.yahoo.co.jp/pickup/6607855?source=rss",
+   "title": "植松聖死刑囚含む2人の死刑執行",
+   "link": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
    "source": "Yahoo!ニュース",
-   "time": "2026-12-27T21:18:31.000Z"
+   "time": "2026-12-28T00:50:37.000Z"
   },
   {
    "cat": "主なニュース",
-   "title": "村上宗隆の弟慶太 社会人チームへ",
-   "link": "https://news.yahoo.co.jp/pickup/6607854?source=rss",
+   "title": "関文科相 首相に辞表を提出",
+   "link": "https://news.yahoo.co.jp/pickup/6607884?source=rss",
    "source": "Yahoo!ニュース",
-   "time": "2026-12-27T21:08:35.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "参政党が地方議員に「寄付」要求、大半を公認料で「返還」なのに「税優遇」受けていた…専門家「不適切だ」",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Nc2c0T0pScVlDLTFldjh6Z19LQmtQbXJLeE16Y0JZSzQ4WU5QQkhkdWpvRnNWMjFpRlpwbkxzMTJ4cTRYUlYwdFFIN0dmMUd6SGgtZHUyVzNJaWVvM3FXLURXbk8xQQ?oc=5",
-   "source": "読売新聞",
-   "time": "2026-12-27T20:00:00.000Z"
+   "time": "2026-12-28T00:39:05.000Z"
   },
   {
    "cat": "主なニュース",
    "title": "令和8年12月27日執行 西東京市議会議員選挙 投・開票速報",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JYUtDdDBaR3FUWGtMZkpfMVd1clFTZ1FJOXNXNEdmQ19VWW1mQUo0ZDliMkhfM01XSkNVTGU5Q3RERXh0ZnRXazg4bm5Cc25NY2I5eW1uT2g4OVplNklKd0tXU1pYbUNBVXdpZUFuT00tSnZWVi11a0Zud3Q?oc=5",
    "source": "西東京市",
-   "time": "2026-12-27T18:32:10.000Z"
+   "time": "2026-12-28T00:33:04.000Z"
   },
   {
    "cat": "主なニュース",
-   "title": "【2026年】今年の主な出来事を振り返る（開店･閉店･バス･鉄道関連など） - https://kawariyuku-machida.com/",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wZ1A4UnB4S1J2eE56VlRuM19IdkVISlE2MmZLQV9iS2xlV2dObWJqdVBKWTRoVEZqV1dCMktiMzFhdzlKUl9Wem1VRzlJb19RVzNvTmlXbEFwZDVIbEE?oc=5",
-   "source": "Google ニュース",
-   "time": "2026-12-27T17:03:35.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "【地震情報】茨城県で震度3 津波の心配なし",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OZ1BPcnlSZGlwem9NbVViUmVGTllqdWc5VmZUaDZLeUV0NFNUQWlSYm95YXN1Vm1uUmZnOHhyd1pzY09WTXJHbTlYOXJSMEY2SlBRaWZYWGltaE9IQnZn?oc=5",
-   "source": "NHKニュース",
-   "time": "2026-12-27T15:09:00.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "てつや 妻・峯岸みなみの妊娠報告",
-   "link": "https://news.yahoo.co.jp/pickup/6607852?source=rss",
+   "title": "河野氏評価の半数 東国原氏に投票",
+   "link": "https://news.yahoo.co.jp/pickup/6607880?source=rss",
    "source": "Yahoo!ニュース",
-   "time": "2026-12-27T14:33:52.000Z"
+   "time": "2026-12-28T00:20:54.000Z"
   },
   {
    "cat": "主なニュース",
-   "title": "新潟で3歳死亡 緊急で保護者会",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qcVRLYVgtUWI5UUprWkpVZDliWmdCeExJV015NFJIR05wS0dHeGRvN3JwLVFhWXpqeXNuakt5c2p4S1lDeS16b2FnZ05ZNzdL?oc=5",
+   "title": "剛力 ドラマで油1本かけられる",
+   "link": "https://news.yahoo.co.jp/pickup/6607878?source=rss",
    "source": "Yahoo!ニュース",
-   "time": "2026-12-27T14:24:32.000Z"
+   "time": "2026-12-28T00:17:42.000Z"
   },
   {
    "cat": "主なニュース",
-   "title": "【速報】宮崎県知事選の開票作業終了 東国原氏が30万票超える",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RTXlfU01yQTRVSnl5OEF2UzYxdXVZakVRMnVxTGJOSHhpSEE0d1JLRjAtdVQzR0dHcGxwbndta3gzQlNPbnNoZUZnYW9LUQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "time": "2026-12-27T14:15:00.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "暴風雪、新千歳に想定以上の滞留者 HAP、JRに非常時の体制強化求める",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dXhTT3NhaDl0YU9aQkhJU1dsZXJWaktoakJ3dFp6T2h4a3lwcWlCajFUQ2JabXpHVnktOUVPYUUzcEdoeFY0d2ItUUZEWkg1U3QyQTZsRFRrdw?oc=5",
-   "source": "北海道新聞デジタル",
-   "time": "2026-12-27T13:58:55.000Z"
-  },
-  {
-   "cat": "主なニュース",
-   "title": "東国原氏勝利「どげんかせんと」",
-   "link": "https://news.yahoo.co.jp/pickup/6607846?source=rss",
+   "title": "半導体輸出規制 米大統領が容認へ",
+   "link": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
    "source": "Yahoo!ニュース",
-   "time": "2026-12-27T13:43:11.000Z"
+   "time": "2026-12-28T00:08:17.000Z"
   },
   {
    "cat": "主なニュース",
-   "title": "浅田真央氏ら指導 タラソワ氏死去",
-   "link": "https://news.yahoo.co.jp/pickup/6607842?source=rss",
+   "title": "日ハム 臨時コーチにM-1王者検討",
+   "link": "https://news.yahoo.co.jp/pickup/6607871?source=rss",
    "source": "Yahoo!ニュース",
-   "time": "2026-12-27T13:20:31.000Z"
+   "time": "2026-12-27T23:29:48.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "35歳で体に異変 2児の母難病に",
+   "link": "https://news.yahoo.co.jp/pickup/6607872?source=rss",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T23:16:25.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "私的訓練 逮捕前OBが「陳述書」",
+   "link": "https://news.yahoo.co.jp/pickup/6607868?source=rss",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T23:15:19.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "「鼻毛凍り大変」北海道で-32.1",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2VGQxNktLM1RWZXd3X0lUdzFRODdjUGkzQkswY2VCVDI4bmFucVFyamJQaURWRWtaRGw1VHh1eEhndDMzQjM3Y3k0WndTdzVV?oc=5",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T22:52:48.000Z"
+  },
+  {
+   "cat": "主なニュース",
+   "title": "滝川クリステルの事故で救助の一般男性に最高位の感謝状 東京消防庁から「非常に名誉」",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aM1hkdjJLU0pGLXpkNmxmdXVRVXFjR1NWdmlnZGVTRjdmVUNXaFVKbGxjNEFqSjNKeUlOcll2VDZJbHNUSkxidVNGOTdZdlJUcEJNVTFtZjNlQjRBVllz?oc=5",
+   "source": "ライブドアニュース",
+   "time": "2026-12-27T22:24:16.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "パリ百貨店BHV 170年の歴史に幕",
+   "link": "https://news.yahoo.co.jp/pickup/6607870?source=rss",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T23:25:05.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "トランプ政権がイランに直接対話を要求 書簡に通信アプリの番号 イランも受け取り認める",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS1ZpOXIxTnVwV1dCZnBwM042TmFNSU0yMTBack1JdjUwcGUzSTlGSkpUbUxJWDdiNHAxbVo5MnpseXEtOGhlbnIxS3JRMkJuMXZscEZUcnpLQXl3dnFOOHpXdk1zRHAtbjVFcV85RVZSUjBCZDVybzhWY1A4NTU4WHBycXE3djNDUmI5Zw?oc=5",
+   "source": "産経ニュース",
+   "time": "2026-12-27T23:11:03.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "プーチン露大統領の失策がNATO拡大を促進 ウクライナ隣国モルドバはどう動くか",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kZUVHdUJ5bHBvb29iR0N5dndxZ1NpWUdWRWFJb1c2QlhkRElFQmVoeGRBSjExYVJoMWlIUFZBaUpLWDNLeDVUb1hndGlFazRpVDA3MlZEeVhkUXU1WXpTRFREQWlUeE1GdUJObGFhUUVaTFN2VGhad01FaEFvZG8?oc=5",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T23:06:13.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "キューバ攻撃、カリブ海に強まる警戒 メキシコ「武力行使は断固拒否」",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RaHBBYklCb0VtYTdRY002TXVVZWt4WFpyZHI5SzFpX2Vac2U3SEVmeWFYNUNXbFFfc2c2Q0NDLTc4aEJuWWZkY1F0cjZoR2o0VHdfYk5Nd3B5SGNGZ0V0X2tYNHNSV0lEcjdJLQ?oc=5",
+   "source": "日本経済新聞",
+   "time": "2026-12-27T21:07:40.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "ロシア領にウクライナ製弾道弾 長距離攻撃の応酬再開（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82QTY2TndvcUVkZzc5Szd5eU5jeXFzMkFnemRFalpqeDF6dnFjZ2hYODIwa0dIZG9yX0o4WUZ2ODhLS3FseWpzeXhWbmRFOWNaXzZqR1ExQ2UyOUNwSVN5alZERjZqYUh5UVkwVENaSDNKYXFWVkVGMlNoa05YdHM?oc=5",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T20:14:36.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "トランプ大統領 ソマリアへの送金禁止を表明 移民の母国への送金が「テロリストに渡っている」と一方的に主張",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhaklpemZORmpkak1aMnJTejE1U2MwbHBDVGI2M0lHWkwtTkMzNWx1c3I4WnNoVkdqMC1jbkZpMndoVWw4XzJYcTJyN3ZNLUNmTURxUFVkczViSlBJdllBb0w5NXYtTW1HUVBrV3UySzNIWWRtQ3pXWVdpZjVMbGM?oc=5",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T20:14:32.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "2028年の民主党大統領候補の本命オソフの強み、共和党のバンス、ルビオとの戦いになったら結果はどうなる？",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zbGw0al9qRWp6c2RrZ21GTV9iS281ekFjNHNHcHFiaUdHRHZyelBpRGt1U21SeGlHVXhPdnJ3d2NUc1FTLUhUUGlQbFFwMENlLVZRWWQ4VU1DbkdDM20wODFJV0ltSWxjbmY5dk5kSEVZRnRxT2NDblJlUTdRa2s?oc=5",
+   "source": "Yahoo!ニュース",
+   "time": "2026-12-27T20:03:05.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "狙われた冷凍庫、IoT機器の脆弱性に隙 ロシア攻撃に欧州政府身構え",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wdk9MeVZyZVdUSm9uWEl6eXZhc09hMTNDc2tBOFRBSkVGZk9wdG9uMTFGTzdCY1NNTDJrU1pmeHk1MDI2ZVFuV3RITzk1cVVfanZ6Y3ptN0xZOUstOFlETVNUaHU1Qm1KSGFGaQ?oc=5",
+   "source": "日本経済新聞",
+   "time": "2026-12-27T20:00:00.000Z"
+  },
+  {
+   "cat": "国際",
+   "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5RmJjeWhTQWRwbm9aU3V4RFRmT3hVaUYySWNFZDZrRjJmNklDQ2dzVHlEOVZRWEN3V084OGpnWmExOEZrQnJId2YzMkFIM19PNjN4Rkk1cVlYbkNjSFZjQ1JsSlAwSC01?oc=5",
+   "source": "GIGAZINE",
+   "time": "2026-12-27T13:10:00.000Z"
   },
   {
    "cat": "国際",
@@ -189,69 +252,6 @@
    "link": "https://news.yahoo.co.jp/pickup/6607829?source=rss",
    "source": "Yahoo!ニュース",
    "time": "2026-12-27T11:37:32.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "反政権デモ100人拘束 ネタニヤフ氏が抗議呼び掛け イスラエル（時事通信）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jUlpSVnZ3dTRSV3dkYjRySXVYZVpPSjNwNjNsQUF1bEpnU2RZTC1VcS1DekQ2Vy0xM0NtZnY0WnFkck5iOXh6X0p2WkVKaHc0ZGJZbjZLZlZxZ2lqUTlkVm5pQlRYWGxPSHlDT3hoOFpOanZMWkFld1FoWnlQRG8?oc=5",
-   "source": "Yahoo!ニュース",
-   "time": "2026-12-27T11:24:32.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "フランスの次世代戦闘機計画AC2F、2031年の実証機初飛行を目指す",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNclZueVIwVlFJZU1fZ0tIbjFDMF8weVVuRUNyRTRfU2VwM2JpX1E0RHdENi1RVENlNHZHdUZLUnk0Sk1VNlo5TUNKdE9aazh5ZjJUc3FtbWpUNnVBZzEyU0FKUVRjNDRzdjNiSE1PZ1JVNmpTQzdvUWN3VXBoSTNRZEdDMTFpMmlZS0t3MjJPRVR3OEhKR0xLamh0TkdaZUFraFhlMHNxSGpGTlM2cFdrc2JWalpNSThUaWlLbHpPVktCVHFPZW1RQjFpclFZdWw2RDNMR19KMmxRY3QtdDZZX05xUHA?oc=5",
-   "source": "航空万能論GF",
-   "time": "2026-12-27T11:16:12.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "野生のチンパンジーがゴリラを襲って殺す行動、初めて目撃 21年独研究チーム(1/2)",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oWnlvc0dEX2ZTSzBLNk4xa1U0TnRNTUlJR0VlZ2MzM2t4dzRHc3Y3VF8wM3cxbVBKNjhTck1Td0N0V1BETU82WXZVYXNZYWtqM3kxeA?oc=5",
-   "source": "CNN.co.jp",
-   "time": "2026-12-27T10:05:00.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "画像 | ウクライナ戦争が終わると困る人がいる…プーチンが手放さざるを得ない｢巨大な石油利権｣を狙う人物の正体",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLVZOMjZqWWxOdHFXbXROSmwyWGlhZFZibFhvY1hfYmhEdHBGbHZvRGxvWnRWYXlIV25fSy1GSjd5VVVVQ1B5SlNCb1k5cDNjUjBTYlQ1aU43LUdMX0g1eTNLSzhkVThZbkh5MUxncGhPcm0zRTExbGFxc1VUZGlYR0tCYkRhUEctRV9aX2FXTTVmZG9MRllzelVOQ3ZFSXlrbUYwMm1ZeUxmSXBwVnl2NQ?oc=5",
-   "source": "PRESIDENT Online（プレジデントオンライン）",
-   "time": "2026-12-27T10:00:00.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "韓国、高校生も異例の抗議集会 最高裁長官弾劾で国会前行進",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wZXBienI0SElOQkNUVFBWWHllYkIzdmpYWjF2aWpPcnZlRVpDWEg3bm04T3N3cnh3NWtyVER1amxGbWh2YXFMZ2FMVFZqeVl2U0ZyUFBzOTFranA4eVZBNng5NA?oc=5",
-   "source": "時事ドットコム",
-   "time": "2026-12-27T09:47:00.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "悪い方向に向かっている分野、「物価」が７４・１％で最悪に…内閣府「社会意識に関する世論調査」",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IUjJCMHdNVjJiMmdibll4VE5yMlgzV0ZBbF9tSHdGUmhCWmdCbnVOT21QeDRnZk5mZFh0ZTRHTFllNDdOOTN3Z2JVQlJ4UFlacnR3bFBsM2pvemVCWkszTGR6QmJ4UQ?oc=5",
-   "source": "読売新聞",
-   "time": "2026-12-27T09:18:00.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "住宅のために空軍基地が消える！ 東京23区より少し広い国が選んだ切実な「戦闘機選び」とは",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXpQOVRUT2EydDlLa3RrOTF4Z1VMQzYyaFdDUmZQQlpvRFZHZ0hEUHkzWVVibFp0OXRoZlZZNEtPcnpNZmMyaHoxX3JWSnFNZXlBWlpwZGNFaklMTmJkTm9xSkVveGJGNThKVWFjbHpFZHJScHZKa3lGLXNzOFp6MEVJSFQ2U3VF?oc=5",
-   "source": "carview!",
-   "time": "2026-12-27T09:12:00.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "深刻な栄養不良を抱えていた犬を近隣住民の通報で救助 新しい家族に迎えられ「見違えるほどの幸せな現在」に祝福の声",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5akQyZmUtVThFdGNLb0VRZUVGQ1N5TzdCQ29qd24zRWJVMS00eWFrRFg2YldtWGdjdmdnandsd0stTVVnRWMwWGQ4anY?oc=5",
-   "source": "LIMO | くらしとお金の経済メディア",
-   "time": "2026-12-27T08:11:00.000Z"
-  },
-  {
-   "cat": "国際",
-   "title": "GDPが5分の1の日本を中国はどう見ているのか 日中は「アルゼンチンと日本の関係」に【日中関係の現在地】",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WR0VvX3AxWG80LUZIaGNpYlItWjh4YWhaTUxkLWlNRnVwclNURmEwWGlrUGI5bncyLU9aYlpBTlNDdGRXejc5MkFRR2l4QQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "time": "2026-12-27T08:00:00.000Z"
   }
  ]
 }
